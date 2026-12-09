@@ -435,6 +435,14 @@ footer a{color:#A9BCC9;text-decoration:none}footer a:hover{color:#fff}
 </div>
 <figure class="fx-media"><video controls playsinline preload="none" width="960" height="646" style="aspect-ratio:960/646" data-video="gestion-lots" aria-label="La page Gestion des Lots"></video><figcaption data-ar="صفحة تدبير الدفعات">La page Gestion des Lots</figcaption></figure>
 </article>
+<article class="fx-f sr" id="rangement-stock">
+<div class="fx-txt">
+<h3 class="serif" data-ar="ترتيب المخزون">Rangement de stock</h3>
+<p data-ar="الصفحة التي تبيّن مكان كل منتج في الصيدلية. يُكتب اسم المنتج أو تُمسح العلبة بقارئ الرموز أو بالكاميرا، فيضيء مكانه بالأخضر: الرف، الدرج، الثلاجة أو المخزن. تُرسم الصيدلية كما هي في الواقع، وتُرتَّب السلع الواردة بمسح ملصق الرف ثم العلب، وبعد كل عملية بيع يبيّن التصميم أين توجد المنتجات المبيعة.">La page qui dit où se trouve chaque produit dans l&#x27;officine. On tape le nom ou on scanne la boîte, à la douchette ou à la caméra : sa zone s&#x27;allume en vert, rayon, tiroir, frigo ou réserve. L&#x27;officine se dessine comme dans la réalité, les arrivages se rangent en scannant l&#x27;étiquette du rayon puis les boîtes, et après chaque vente le plan montre où prendre les produits.</p>
+<ul><li data-ar="لا مزيد من البحث: مسحة واحدة للعلبة فيظهر مكانها بالأخضر، حتى لمساعد جديد.">Fini les recherches : un bip sur la boîte et son emplacement s&#x27;allume en vert, même pour un nouveau collaborateur.</li><li data-ar="تصميم الصيدلية: تُوضع الرفوف والأدراج والثلاجة والكونتوار في أماكنها الحقيقية، ويتقاسمه كل الفريق.">Le plan de l&#x27;officine : rayons, tiroirs, frigo et comptoir placés à leur vraie place, partagé par toute l&#x27;équipe.</li><li data-ar="ترتيب السلع الواردة بالمسح: يُمسح ملصق QR للرف ثم العلب، فيُرتَّب كل منتج في مكانه مع إشارة صوتية.">Les arrivages rangés au scanner : on scanne l&#x27;étiquette QR du rayon puis les boîtes, chaque produit est rangé avec un bip.</li><li data-ar="مكان مقترح لكل منتج جديد حسب شكله، وملصقات QR للأماكن تُطبع على ورقة A4.">Une zone proposée pour chaque nouveau produit selon sa forme, et des étiquettes QR des zones imprimées sur une feuille A4.</li></ul>
+</div>
+<figure class="fx-media"><video controls playsinline preload="none" width="1280" height="720" style="aspect-ratio:1280/720" data-video="rangement-stock-complet" data-fr-seul data-t="2" poster="/assets/video-rangement-stock.jpg" aria-label="Rangement de stock : la démonstration complète"></video><figcaption data-ar="ترتيب المخزون: العرض الكامل (بالفرنسية)">Rangement de stock : la démonstration complète</figcaption></figure>
+</article>
 <article class="fx-f sr" id="inventaire">
 <div class="fx-txt">
 <h3 class="serif" data-ar="جرد المخزون">Inventaire</h3>
@@ -714,7 +722,7 @@ els.forEach(function(e){io.observe(e)});})();
   try { var m = /[?&]lang=(fr|ar)\b/.exec(location.search); ar = m ? m[1] === 'ar' : localStorage.getItem('ps-site-lang') === 'ar'; } catch (e) {}
   var base = 'https://app.mapharmastock.com/guide/' + (ar ? 'ar-' : 'fr-');
   var vs = document.querySelectorAll('video[data-video]');
-  function charger(v) { if (v.src) return; v.preload = 'metadata'; v.src = (v.hasAttribute('data-fr-seul') ? 'https://app.mapharmastock.com/guide/fr-' : base) + v.getAttribute('data-video') + '.mp4#t=0.1'; }
+  function charger(v) { if (v.src) return; v.preload = 'metadata'; v.src = (v.hasAttribute('data-fr-seul') ? 'https://app.mapharmastock.com/guide/fr-' : base) + v.getAttribute('data-video') + '.mp4#t=' + (v.getAttribute('data-t') || '0.1'); }
   if (!('IntersectionObserver' in window)) { vs.forEach(charger); return; }
   var io = new IntersectionObserver(function (en) { en.forEach(function (x) { if (x.isIntersecting) { charger(x.target); io.unobserve(x.target); } }); }, { rootMargin: '500px 0px' });
   vs.forEach(function (v) { io.observe(v); });
