@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="fr"><head>
+<html lang="fr">
+<head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Vous êtes fournisseur ? Présentez vos offres aux pharmacies — ZILI Pharma</title>
@@ -16,332 +17,323 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Vous êtes fournisseur ? Présentez vos offres aux pharmacies — ZILI Pharma">
 <meta name="twitter:description" content="Grossistes-répartiteurs et laboratoires : créez gratuitement votre espace fournisseur ZILI Pharma et publiez vos promotions et nouveautés auprès des pharmacies du Maroc.">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=Unbounded:wght@700;900&amp;display=swap" rel="stylesheet">
+<meta property="og:image" content="https://mapharmastock.com/assets/og-zili-pharma.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:image" content="https://mapharmastock.com/assets/og-zili-pharma.jpg"><link rel="stylesheet" href="/assets/ps-site.css?v=18"><script type="application/ld+json" data-ps-org="">{"@context":"https://schema.org","@type":"Organization","name":"ZILI Pharma","url":"https://mapharmastock.com/","logo":"https://mapharmastock.com/assets/og-zili-pharma.jpg","contactPoint":{"@type":"ContactPoint","telephone":"+33638557513","contactType":"customer service","availableLanguage":["French","Arabic"]}}</script><link rel="stylesheet" href="/assets/ps-theme.css?v=8"><meta name="ps-title-ar" content="هل أنت مورّد؟ اعرض منتجاتك على الصيدليات — ZILI Pharma"><meta name="ps-desc-ar" content="تجار الجملة والمختبرات: أنشئوا مجانا فضاء المورد على ZILI Pharma وانشروا عروضكم وجديدكم لدى صيدليات المغرب."><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://mapharmastock.com/"},{"@type":"ListItem","position":2,"name":"Fournisseurs","item":"https://mapharmastock.com/fournisseurs/"}]}</script><link rel="icon" type="image/svg+xml" href="/assets/zili-pharma-icone.svg"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Le compte fournisseur est-il gratuit ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. La création du compte et la publication des annonces sont gratuites et sans engagement."}}, {"@type": "Question", "name": "Qui peut s'inscrire ?", "acceptedAnswer": {"@type": "Answer", "text": "Les grossistes-répartiteurs, les laboratoires et les fournisseurs de parapharmacie au Maroc. Notre équipe vérifie chaque société avant d'activer le compte."}}, {"@type": "Question", "name": "Comment les pharmacies commandent-elles mes produits ?", "acceptedAnswer": {"@type": "Answer", "text": "Vous rattachez vos produits à votre annonce, et les pharmacies les commandent directement depuis ZILI Pharma. Vous recevez la commande dans votre espace, la confirmez ou ajustez les quantités, et la facture est créée au passage en livraison."}}, {"@type": "Question", "name": "Puis-je publier en arabe ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Vous écrivez vous-même la version arabe, ou elle est traduite automatiquement à la validation de l'annonce."}}, {"@type": "Question", "name": "Combien de temps reste mon annonce en ligne ?", "acceptedAnswer": {"@type": "Answer", "text": "7, 15 ou 30 jours, au choix. L'annonce disparaît toute seule à la fin, et vous pouvez la republier."}}]}</script>
 <style>
-:root{
-  --teal:#0891b2;--teal2:#06b6d4;--teal3:#0e7490;
-  --green:#10b981;--orange:#f59e0b;--red:#ef4444;
-  --dark:#0c1a2e;--text:#1e293b;--gray:#64748b;--gray2:#94a3b8;
-  --border:#e2e8f0;--light:#f0f9ff;--light2:#e0f2fe;
-  --bg:#f8fafc;
+:root{--ink:#0B1B2B;--ink2:#34495C;--mute:#4A5D6E;--ground:#F4F6F3;--line:#E1E7E4;--acc:#0E6B6A;--acc2:#0B5857;--mint:#7FD1C7;--amber:#E9A23B}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ground);font-family:'Inter',system-ui,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:var(--acc)}
+.serif{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:400}
+.wrap{max-width:1240px;margin:0 auto}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(-1.2deg)}50%{transform:translateY(-12px) rotate(-1.2deg)}}
+@keyframes floaty2{0%,100%{transform:translateY(0)}50%{transform:translateY(10px)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 10px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes shine{from{left:-60%}to{left:130%}}
+@keyframes grow{from{transform:scaleY(.2)}to{transform:scaleY(1)}}
+.rv{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.d1{animation-delay:.08s}.d2{animation-delay:.18s}.d3{animation-delay:.28s}.d4{animation-delay:.38s}
+.sr{opacity:1}
+.js .sr{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.js .sr.in{opacity:1;transform:none}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:16px;text-decoration:none;border-radius:14px;padding:16px 26px;transition:transform .2s,box-shadow .2s,background .2s,border-color .2s,color .2s;min-height:48px}
+.btn:hover{transform:translateY(-2px)}
+.btn-p{background:var(--acc);color:#fff;box-shadow:0 10px 30px rgba(14,107,106,.35)}
+.btn-p:hover{background:var(--acc2);color:#fff;box-shadow:0 16px 40px rgba(14,107,106,.45)}
+.btn-p::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);animation:shine 3.2s ease-in-out infinite}
+.btn-g{background:#fff;color:var(--ink);border:1.5px solid #CFD8D6}
+.btn-g:hover{border-color:var(--acc);color:var(--acc)}
+.btn-o{color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+.btn-o:hover{border-color:#fff;color:#fff}
+/* navigation */
+.nav{position:sticky;top:0;z-index:50;background:rgba(244,246,243,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{padding:16px 32px;display:flex;align-items:center;gap:36px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.logo i{width:40px;height:40px;border-radius:12px;background:var(--ink);display:flex;align-items:center;justify-content:center}
+.logo span{font-size:28px}
+.nav .links{display:flex;gap:28px;flex-grow:1}
+.nav a.lk{white-space:nowrap;color:var(--ink2);text-decoration:none;font-weight:600;font-size:15px;position:relative}
+.nav a.lk::after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:0;background:var(--acc);transition:width .25s}
+.nav a.lk:hover{color:var(--ink)}.nav a.lk:hover::after{width:100%}
+.nav-actions{display:flex;align-items:center;gap:18px}
+.nav .btn{padding:11px 20px;font-size:15px;white-space:nowrap}
+@media (max-width:1320px){.nav .links a[href='/blog/']{display:none}}
+@media (max-width:1200px){.nav .links a[href='#journee']{display:none}}
+@media (max-width:1100px){.nav .links{gap:20px}}
+/* hero */
+.hero{position:relative;padding:90px 32px 110px;overflow:hidden}
+html{overflow-x:hidden}
+.glow{position:absolute;border-radius:50%;pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:64px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid #DCE3E0;border-radius:999px;padding:8px 16px 8px 10px;font-size:14px;font-weight:600;color:var(--ink2)}
+.dot{width:10px;height:10px;border-radius:50%;background:#25D366;animation:pulse 2s infinite;flex-shrink:0}
+.hero h1{margin:26px 0 0;font-size:78px;line-height:1.02;letter-spacing:-.02em}
+.hero h1 em{color:var(--acc)}
+.lead{margin:26px 0 0;font-size:20px;line-height:1.6;color:var(--mute);max-width:540px}
+.ctas{display:flex;gap:14px;margin-top:38px;flex-wrap:wrap}
+.ticks{display:flex;gap:26px;margin-top:34px;color:var(--mute);font-size:14px;font-weight:600;flex-wrap:wrap}
+.ticks span{display:flex;align-items:center;gap:8px}
+.mock{position:relative;height:560px}
+.screen{position:absolute;inset:20px 0 0 20px;animation:floaty 7s ease-in-out infinite;background:#fff;border-radius:24px;border:1px solid #DCE3E0;box-shadow:0 50px 90px -30px rgba(11,27,43,.35);overflow:hidden;display:flex}
+.screen .side{width:150px;background:#EEF5F3;border-right:1px solid #DCE3E0;padding:20px 14px;display:flex;flex-direction:column;gap:10px}
+.screen .side i{display:block;height:8px;border-radius:6px;background:#C9DAD6}
+.screen .main{flex-grow:1;padding:24px;display:flex;flex-direction:column;gap:16px}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.kpi{border-radius:14px;padding:14px}
+.kpi small{display:block;font-size:10px;font-weight:700;color:var(--mute)}
+.kpi b{font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:400;font-size:30px}
+.chart{flex-grow:1;border-radius:16px;border:1px solid var(--line);padding:18px;display:flex;align-items:flex-end;gap:12px}
+.bar{flex-grow:1;border-radius:8px 8px 3px 3px;background:#CFE6E3;transform-origin:bottom;animation:grow 1.4s cubic-bezier(.2,.7,.2,1) both}
+.toast{position:absolute;left:-30px;bottom:60px;animation:floaty2 6s ease-in-out infinite;background:var(--ink);color:#fff;border-radius:18px;padding:16px 20px;display:flex;align-items:center;gap:14px;box-shadow:0 24px 50px -20px rgba(11,27,43,.6)}
+.toast .b{width:38px;height:38px;border-radius:11px;background:#25D366;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.toast strong{display:block;font-size:15px}.toast small{display:block;font-size:13px;color:#A9BCC9}
+.langchip{position:absolute;right:-10px;top:0;animation:floaty2 7s ease-in-out infinite;animation-delay:1s;background:#fff;border:1px solid #DCE3E0;border-radius:16px;padding:12px 16px;display:flex;gap:10px;box-shadow:0 20px 40px -20px rgba(11,27,43,.35);font-weight:700;font-size:14px;color:var(--acc)}
+/* bandeau */
+.band{background:var(--ink);color:#DCEAF1;padding:11px 0;overflow:hidden}
+.band:hover .mq{animation-play-state:paused}
+.mq{display:flex;gap:56px;width:max-content;animation:marquee 40s linear infinite;font-size:19px;font-style:italic;white-space:nowrap}
+.mq i{color:var(--mint);font-style:normal}
+/* chiffres */
+.stats{padding:90px 32px 30px}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.stat{border-top:2px solid var(--ink);padding-top:20px}
+.stat b{display:block;font-size:64px;line-height:1}
+.stat p{margin:10px 0 0;color:var(--mute);font-size:15px;line-height:1.5}
+/* fonctions */
+.sec{padding:90px 32px}
+.sec-h{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:44px}
+.h2{margin:0;font-size:58px;line-height:1.05;letter-spacing:-.015em}
+.sec-h p{margin:0;color:var(--mute);font-size:17px;line-height:1.6;max-width:400px}
+.bento{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:32px;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,border-color .35s}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 50px -18px rgba(11,27,43,.25);border-color:#9FCFCB}
+.card h3{margin:22px 0 10px;font-size:21px;font-weight:700}
+.card p{margin:0;color:var(--mute);font-size:15px;line-height:1.65}
+.ico{width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:#E3F1EF;color:var(--acc);transition:transform .35s,background .35s,color .35s}
+.card:hover .ico{transform:rotate(-6deg) scale(1.08);background:var(--acc);color:#fff}
+.span2{grid-column:span 2}
+.card.dark{background:var(--ink);border-color:var(--ink);color:#fff;display:flex;gap:36px;align-items:center;padding:36px}
+.card.dark h3{font-size:26px}.card.dark p{color:#B8C9D4;font-size:16px}
+.card.dark .ico{background:rgba(127,209,199,.16);color:var(--mint)}
+.mini{width:250px;flex-shrink:0;display:flex;flex-direction:column;gap:10px}
+.mini div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:14px}
+.mini b{display:block;font-size:14px}.mini small{display:block;font-size:12px;color:#A9BCC9;margin-top:4px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+/* journée */
+.day{padding:100px 32px;background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.14em;color:var(--acc)}
+.tl{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:64px}
+.tl::before{content:"";position:absolute;left:6%;right:6%;top:27px;height:2px;background:linear-gradient(90deg,#9FCFCB,var(--acc),#9FCFCB)}
+.step{position:relative;text-align:center;padding:0 8px}
+.step .t{width:56px;height:56px;margin:0 auto;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px;border:6px solid #fff;transition:transform .3s,background .3s}
+.step:hover .t{transform:scale(1.12);background:var(--acc)}
+.step h3{margin:22px 0 8px;font-size:20px}
+.step p{margin:0;color:var(--mute);font-size:15px;line-height:1.65}
+/* réseau */
+.net{max-width:1240px;margin:0 auto;border-radius:34px;background:var(--ink);color:#fff;padding:72px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:60px;align-items:center;position:relative;overflow:hidden}
+.net h2{margin:16px 0 0;font-size:54px;line-height:1.06}
+.net p.l{margin:22px 0 0;color:#B8C9D4;font-size:17px;line-height:1.7}
+.row{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:20px 22px;display:flex;gap:16px;align-items:center;transition:transform .3s,background .3s}
+.row:hover{transform:translateX(6px);background:rgba(255,255,255,.1)}
+.row strong{display:block}.row small{display:block;font-size:13px;color:#A9BCC9}
+.tag{font-size:12px;font-weight:800;color:var(--ink);border-radius:999px;padding:5px 10px;flex-shrink:0}
+/* faq */
+.faq{padding:40px 32px 110px}
+.faq .in{max-width:900px;margin:0 auto}
+.faq details{border-bottom:1px solid #DCE3E0;padding:22px 0}
+.faq summary{cursor:pointer;list-style:none;font-weight:700;font-size:18px;display:flex;justify-content:space-between;gap:20px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary span{transition:transform .25s;color:var(--acc);font-size:24px;line-height:1}
+.faq details[open] summary span{transform:rotate(45deg)}
+.faq p{margin:12px 0 0;color:var(--mute);line-height:1.7;font-size:16px}
+/* cta + footer */
+.final{max-width:1240px;margin:0 auto;border-radius:34px;padding:80px 60px;text-align:center;background:linear-gradient(135deg,var(--acc),#0B4A55);color:#fff}
+.final h2{margin:0;font-size:60px;line-height:1.05}
+.final p{margin:20px auto 0;max-width:560px;color:#D3ECEA;font-size:18px;line-height:1.6}
+footer{background:var(--ink);color:#A9BCC9;padding:56px 32px}
+footer .wrap{display:flex;justify-content:space-between;gap:40px;align-items:flex-start;flex-wrap:wrap}
+footer nav{display:flex;gap:60px;font-size:14px;flex-wrap:wrap}
+footer nav div{display:flex;flex-direction:column;gap:10px}
+footer nav b{color:#fff}
+footer a{color:#A9BCC9;text-decoration:none}footer a:hover{color:#fff}
+/* arabe */
+[dir="rtl"] body,[dir="rtl"] .serif{font-family:'Cairo','Plus Jakarta Sans',sans-serif}
+[dir="rtl"] .hero h1{font-size:64px;line-height:1.2}
+[dir="rtl"] .toast{left:auto;right:-30px}
+/* responsive */
+@media (max-width:1024px){
+ .hero .wrap,.net{grid-template-columns:1fr}
+ .mock{height:480px;max-width:620px}
+ .stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .bento{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .tl{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:48px}.tl::before{display:none}
+ .nav .links{display:none}
+ .sec-h{flex-direction:column;align-items:flex-start}
 }
-*{margin:0;padding:0;box-sizing:border-box;}
-html{scroll-behavior:smooth;}
-body{font-family:'Inter',sans-serif;background:#fff;color:var(--text);overflow-x:hidden;}
-
-/* TOPBAR */
-.topbar{background:var(--teal);padding:.5rem 5%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.4rem;}
-.topbar p{color:white;font-size:.8rem;font-weight:500;}
-.topbar p strong{background:rgba(255,255,255,.2);padding:.15rem .55rem;border-radius:100px;margin-right:.3rem;}
-.topbar-links{display:flex;gap:1.5rem;}
-.topbar-links a{color:rgba(255,255,255,.9);font-size:.78rem;text-decoration:none;font-weight:500;display:flex;align-items:center;gap:4px;}
-.topbar-links a:hover{color:white;}
-
-/* NAV — ChannelEngine dark style */
-nav{position:sticky;top:0;z-index:200;background:#0c1a2e;box-shadow:0 2px 20px rgba(0,0,0,.3);}
-.nav-inner{display:flex;align-items:center;justify-content:space-between;padding:0 5%;max-width:1400px;margin:0 auto;height:68px;}
-.nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0;}
-.logo-icon{width:34px;height:34px;background:linear-gradient(135deg,var(--teal),var(--green));border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:17px;}
-.logo-text{font-family:'Unbounded',sans-serif;font-weight:900;font-size:1rem;color:white;}
-.logo-text span{color:var(--teal2);}
-
-/* MEGA MENU */
-.nav-menu{display:flex;align-items:center;list-style:none;height:100%;margin:0 auto;padding:0 2rem;}
-.nav-menu>li{height:100%;display:flex;align-items:center;position:relative;}
-.nav-menu>li>a{color:rgba(255,255,255,.75);text-decoration:none;font-size:.83rem;font-weight:500;padding:0 1rem;height:100%;display:flex;align-items:center;gap:5px;transition:color .2s;white-space:nowrap;border-bottom:2px solid transparent;letter-spacing:.01em;}
-.nav-menu>li>a:hover,.nav-menu>li.open>a{color:white;border-bottom-color:var(--teal2);}
-.nav-menu>li>a .arrow{font-size:.55rem;transition:transform .25s;display:inline-block;opacity:.6;}
-.nav-menu>li.open>a .arrow{transform:rotate(180deg);opacity:1;}
-
-/* DROPDOWN */
-.dropdown{display:none;position:absolute;top:calc(100% + 1px);left:50%;transform:translateX(-50%);background:white;border:1px solid var(--border);border-radius:16px;box-shadow:0 24px 70px rgba(0,0,0,.18);padding:1.5rem;z-index:300;min-width:580px;animation:dropIn .22s ease;}
-.nav-menu>li.open .dropdown{display:flex;}
-@keyframes dropIn{from{opacity:0;transform:translateX(-50%) translateY(-6px)}to{opacity:1;transform:translateX(-50%) translateY(0)}}
-.dd-col{flex:1;}
-.dd-col+.dd-col{padding-left:1.4rem;border-left:1px solid var(--border);margin-left:1.4rem;}
-.dd-label{font-size:.63rem;font-weight:700;color:var(--gray2);letter-spacing:.12em;text-transform:uppercase;margin-bottom:.9rem;padding-bottom:.5rem;border-bottom:1px solid var(--border);}
-.dd-items{display:flex;flex-direction:column;gap:.1rem;}
-.dd-item{display:flex;align-items:flex-start;gap:.7rem;padding:.6rem .7rem;border-radius:9px;text-decoration:none;transition:background .15s;}
-.dd-item:hover{background:var(--light);}
-.dd-item-icon{width:36px;height:36px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:17px;flex-shrink:0;background:var(--bg);}
-.dd-item-text .title{font-size:.83rem;font-weight:600;color:var(--dark);display:block;margin-bottom:.12rem;}
-.dd-item-text .sub{font-size:.72rem;color:var(--gray2);line-height:1.4;}
-.dd-promo{background:linear-gradient(135deg,#0c1a2e,#0c3a5c);border-radius:12px;padding:1.2rem;margin-top:.7rem;}
-.dd-promo .dp-tag{font-size:.62rem;font-weight:700;color:var(--teal2);letter-spacing:.08em;text-transform:uppercase;margin-bottom:.4rem;}
-.dd-promo .dp-title{font-size:.83rem;font-weight:700;color:white;margin-bottom:.3rem;line-height:1.35;}
-.dd-promo .dp-sub{font-size:.72rem;color:rgba(255,255,255,.5);margin-bottom:.75rem;line-height:1.4;}
-.dd-promo a{font-size:.76rem;font-weight:700;color:var(--teal2);text-decoration:none;}
-.dd-promo a:hover{color:white;}
-
-/* NAV ACTIONS */
-.nav-actions{display:flex;gap:.6rem;align-items:center;flex-shrink:0;}
-.nav-login{color:rgba(255,255,255,.7);text-decoration:none;font-size:.8rem;font-weight:500;padding:.5rem .95rem;border-radius:7px;border:1px solid rgba(255,255,255,.2);transition:all .2s;white-space:nowrap;display:flex;align-items:center;gap:5px;}
-.nav-login:hover{border-color:rgba(255,255,255,.5);color:white;}
-.nav-cta{background:var(--teal);color:white;padding:.5rem 1.2rem;border-radius:7px;font-size:.8rem;font-weight:700;text-decoration:none;transition:all .2s;box-shadow:0 4px 14px rgba(8,145,178,.4);white-space:nowrap;}
-.nav-cta:hover{background:var(--teal2);transform:translateY(-1px);}
-
-/* HAMBURGER MOBILE */
-.nav-hamburger{display:none;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.1);border:none;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;}
-.nav-hamburger span{display:block;width:18px;height:2px;background:white;border-radius:2px;transition:all .3s;}
-.mobile-menu{display:none;position:fixed;top:68px;left:0;right:0;bottom:0;background:#0c1a2e;z-index:199;overflow-y:auto;padding:1.5rem 5%;}
-.mm-item{border-bottom:1px solid rgba(255,255,255,.07);padding:.9rem 0;}
-.mm-item>a{color:rgba(255,255,255,.85);text-decoration:none;font-size:.95rem;font-weight:600;display:flex;align-items:center;justify-content:space-between;}
-.mm-sub{display:none;padding:.5rem 0 .5rem 1rem;}
-.mm-sub a{display:block;color:rgba(255,255,255,.5);text-decoration:none;font-size:.85rem;padding:.4rem 0;font-weight:400;}
-.mm-sub a:hover{color:white;}
-.mm-ctas{display:flex;flex-direction:column;gap:.8rem;margin-top:1.5rem;}
-.mm-ctas a{text-align:center;padding:.85rem;border-radius:9px;font-size:.9rem;font-weight:700;text-decoration:none;}
-.mm-cta1{background:var(--teal);color:white;}
-.mm-cta2{border:1px solid rgba(255,255,255,.2);color:rgba(255,255,255,.7);}
-@media(max-width:960px){
-  .nav-menu,.nav-actions{display:none!important;}
-  .nav-hamburger{display:flex!important;}
-  .mobile-menu.open{display:block;}
+@media (max-width:640px){
+ .nav .wrap{padding:12px 16px;gap:12px}.nav .lk.login{display:none}.logo span{font-size:24px}
+ .hero{padding:48px 16px 70px}.hero h1{font-size:48px}.lead{font-size:17px}
+ .mock{height:400px}.kpi b{font-size:22px}.kpi small{font-size:8px}.screen .side{display:none}.toast{left:0;right:0;bottom:10px}.langchip{display:none}
+ .stats,.sec,.day,.faq{padding-left:16px;padding-right:16px}
+ .stats .wrap,.bento,.two,.tl{grid-template-columns:1fr}
+ .span2{grid-column:auto}.card.dark{flex-direction:column;align-items:flex-start;padding:28px}.mini{width:100%}
+ .h2,.net h2{font-size:40px}.final h2{font-size:40px}
+ .net{padding:40px 24px;border-radius:24px}.final{padding:56px 24px;border-radius:24px}
+ .stat b{font-size:52px}.mq{font-size:16px}
+ section.netw,section.cta{padding-left:16px!important;padding-right:16px!important}
 }
-
-/* HERO - LIGHT */
-.hero{background:linear-gradient(160deg,#f0f9ff 0%,#ffffff 55%,#f0fdf4 100%);padding:3rem 5% 4rem;display:flex;flex-direction:column;align-items:center;gap:2.5rem;position:relative;overflow:hidden;max-width:100%;}
-.hero::before{content:'';position:absolute;top:-100px;right:-100px;width:600px;height:600px;background:radial-gradient(circle,rgba(6,182,212,.1) 0%,transparent 70%);pointer-events:none;}
-.hero::after{content:'';position:absolute;bottom:-80px;left:-80px;width:400px;height:400px;background:radial-gradient(circle,rgba(16,185,129,.07) 0%,transparent 70%);pointer-events:none;}
-.hero-visual{width:100%;max-width:860px;position:relative;z-index:1;animation:fadeUp .7s ease both;}
-.hero-visual img{width:100%;height:auto;display:block;}
-.hero-content{width:100%;max-width:860px;position:relative;z-index:1;animation:fadeUp .7s .2s ease both;text-align:center;}
-.hero-tag{display:inline-flex;align-items:center;gap:7px;background:rgba(8,145,178,.08);border:1px solid rgba(8,145,178,.2);color:var(--teal3);padding:.38rem .9rem;border-radius:100px;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:1.5rem;}
-.hero h1{font-family:'Unbounded',sans-serif;font-size:clamp(1.8rem,3.5vw,3rem);font-weight:900;line-height:1.1;color:var(--dark);margin-bottom:1.2rem;}
-.hero h1 .accent{color:var(--teal);}
-.hero-sub{font-size:.98rem;color:var(--gray);line-height:1.8;margin-bottom:2rem;max-width:600px;margin-left:auto;margin-right:auto;}
-.hero-btns{display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:1.8rem;justify-content:center;}
-.btn-primary{background:var(--teal);color:white;padding:.85rem 1.8rem;border-radius:8px;font-size:.9rem;font-weight:700;text-decoration:none;transition:all .2s;box-shadow:0 6px 20px rgba(8,145,178,.3);display:inline-block;}
-.btn-primary:hover{background:var(--teal3);transform:translateY(-2px);box-shadow:0 10px 28px rgba(8,145,178,.4);}
-.btn-secondary{background:white;color:var(--teal);padding:.85rem 1.8rem;border-radius:8px;font-size:.9rem;font-weight:600;text-decoration:none;border:1.5px solid rgba(8,145,178,.3);display:inline-block;transition:all .2s;}
-.btn-secondary:hover{border-color:var(--teal);box-shadow:0 4px 14px rgba(8,145,178,.12);}
-.hero-checks{display:flex;gap:1.5rem;flex-wrap:wrap;justify-content:center;}
-.hero-checks span{color:var(--gray);font-size:.82rem;display:flex;align-items:center;gap:8px;font-weight:500;}
-.hero-checks span::before{content:'✓';color:var(--green);font-weight:700;}
-
-/* HERO VISUAL */
-.hero-visual{flex:1;display:flex;justify-content:flex-end;position:relative;z-index:1;animation:fadeUp .7s .2s ease both;}
-@keyframes float-app{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
-@keyframes pulse-dot{0%,100%{opacity:1}50%{opacity:.4}}
-@keyframes slide-badge{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:translateX(0)}}
-.hero-wrap{position:relative;max-width:560px;width:100%;}
-.hero-app-card{background:white;border-radius:16px;box-shadow:0 24px 70px rgba(0,0,0,.12),0 0 0 1px rgba(0,0,0,.04);overflow:hidden;animation:float-app 5s ease-in-out infinite;}
-.float-badge{position:absolute;background:white;border-radius:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.1);animation:slide-badge 1s ease both;z-index:10;border:1px solid var(--border);}
-.fb-top{top:-16px;left:16px;animation-delay:.6s;}
-.fb-bot{bottom:20px;right:-16px;animation-delay:.9s;}
-.fb-icon{font-size:18px;margin-bottom:3px;}
-.fb-val{font-family:'Unbounded',sans-serif;font-size:.95rem;font-weight:900;color:var(--dark);}
-.fb-lbl{font-size:.65rem;color:var(--gray);font-weight:500;}
-
-/* MOCKUP */
-.m-topbar{background:#1e293b;padding:6px 12px;display:flex;align-items:center;justify-content:space-between;}
-.m-logo{display:flex;align-items:center;gap:5px;font-family:'Unbounded',sans-serif;font-weight:700;font-size:8px;color:#06b6d4;}
-.m-logo-i{width:14px;height:14px;background:linear-gradient(135deg,#0891b2,#10b981);border-radius:3px;font-size:7px;display:flex;align-items:center;justify-content:center;}
-.m-user{display:flex;align-items:center;gap:4px;font-size:7px;color:#94a3b8;}
-.m-av{width:16px;height:16px;background:linear-gradient(135deg,#0891b2,#10b981);border-radius:50%;display:flex;align-items:center;justify-content:center;color:white;font-size:5.5px;font-weight:700;}
-.m-body{display:flex;}
-.m-sb{width:100px;background:#0f172a;padding:7px 5px;}
-.m-nav{display:flex;align-items:center;gap:4px;padding:3.5px 5px;border-radius:5px;font-size:6.5px;color:#64748b;margin-bottom:2px;}
-.m-nav.on{background:rgba(6,182,212,.15);color:#06b6d4;}
-.m-main{flex:1;padding:9px;background:#f8fafc;}
-.m-title{font-family:'Unbounded',sans-serif;font-size:6.5px;font-weight:700;color:var(--dark);margin-bottom:6px;}
-.m-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;margin-bottom:5px;}
-.m-kpi{background:white;border-radius:4px;padding:3.5px 4px;border:1px solid var(--border);text-align:center;}
-.m-kpi .kl{font-size:4px;color:var(--gray2);font-weight:700;letter-spacing:.04em;}
-.m-kpi .kv{font-family:'Unbounded',sans-serif;font-size:8.5px;font-weight:900;}
-.m-chart{background:white;border-radius:4px;padding:6px;border:1px solid var(--border);margin-bottom:4px;}
-.m-bars{display:flex;align-items:flex-end;gap:3px;height:36px;}
-.m-bar{flex:1;border-radius:2px 2px 0 0;background:linear-gradient(to top,var(--teal),var(--teal2));}
-.m-top{background:white;border-radius:4px;padding:5px;border:1px solid var(--border);}
-.m-row{display:flex;justify-content:space-between;padding:2px 0;border-bottom:1px solid #f1f5f9;}
-.m-rn{font-size:5.5px;color:var(--dark);font-weight:600;}
-.m-rv{font-size:5.5px;color:var(--green);font-weight:700;}
-
-/* BANDS */
-.brands-band{padding:1.8rem 5%;border-bottom:1px solid var(--border);border-top:1px solid var(--border);background:white;}
-.brands-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;justify-content:center;}
-.brands-inner p{font-size:.72rem;color:var(--gray2);font-weight:700;text-transform:uppercase;letter-spacing:.08em;}
-.brand-pill{display:flex;align-items:center;gap:.4rem;padding:.4rem 1rem;background:var(--bg);border:1px solid var(--border);border-radius:6px;font-size:.75rem;font-weight:600;color:var(--gray);}
-
-.kpi-band{background:var(--dark);padding:3rem 5%;}
-.kpi-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);}
-.kpi-item{padding:1.2rem 1rem;border-right:1px solid rgba(255,255,255,.07);text-align:center;}
-.kpi-item:last-child{border-right:none;}
-.kpi-num{font-family:'Unbounded',sans-serif;font-size:1.8rem;font-weight:900;color:#06b6d4;line-height:1;margin-bottom:.35rem;}
-.kpi-num sup{font-size:.9rem;}
-.kpi-lbl{font-size:.75rem;color:rgba(255,255,255,.7);font-weight:600;margin-bottom:.15rem;}
-.kpi-sub{font-size:.65rem;color:#475569;}
-
-/* GENERAL */
-.section-tag{display:inline-block;color:var(--teal);font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:.7rem;}
-.section-title{font-family:'Unbounded',sans-serif;font-size:clamp(1.45rem,2.6vw,2.1rem);font-weight:900;color:var(--dark);margin-bottom:.9rem;line-height:1.18;}
-.section-sub{color:var(--gray);font-size:.9rem;line-height:1.78;max-width:520px;}
-.divider{height:1px;background:var(--border);max-width:1200px;margin:0 auto;}
-.reveal{opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease;}
-.reveal.visible{opacity:1;transform:translateY(0);}
-@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
-
-/* PROMO */
-.promo{background:linear-gradient(135deg,#f0f9ff,#e0f2fe);padding:4rem 5%;border-top:1px solid var(--light2);border-bottom:1px solid var(--light2);}
-.promo-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;}
-.promo-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(8,145,178,.1);border:1px solid rgba(8,145,178,.2);color:var(--teal3);padding:.3rem .8rem;border-radius:100px;font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:1rem;}
-.promo h2{font-family:'Unbounded',sans-serif;font-size:clamp(1.3rem,2.3vw,1.8rem);font-weight:900;color:var(--dark);margin-bottom:.9rem;line-height:1.2;}
-.promo p{color:var(--gray);font-size:.9rem;line-height:1.75;margin-bottom:1.3rem;}
-.promo-list{list-style:none;display:flex;flex-direction:column;gap:.55rem;margin-bottom:1.5rem;}
-.promo-list li{color:var(--text);font-size:.86rem;display:flex;align-items:center;gap:8px;font-weight:500;}
-.promo-list li::before{content:'✓';color:var(--teal);font-weight:700;}
-.promo-card{background:white;border:1.5px solid var(--light2);border-radius:20px;padding:2.2rem;text-align:center;box-shadow:0 12px 40px rgba(8,145,178,.1);}
-.promo-price{font-family:'Unbounded',sans-serif;font-size:4rem;font-weight:900;color:var(--teal);line-height:1;}
-.promo-price small{font-size:1.4rem;color:var(--gray);font-weight:500;}
-.promo-price-lbl{font-size:.8rem;color:var(--gray);margin-bottom:1.2rem;font-weight:500;}
-.promo-feats{list-style:none;text-align:left;display:flex;flex-direction:column;gap:.5rem;margin-bottom:1.5rem;}
-.promo-feats li{font-size:.8rem;color:var(--gray);display:flex;align-items:center;gap:7px;font-weight:500;}
-.promo-feats li::before{content:'✓';color:var(--green);font-weight:700;}
-
-/* ABOUT */
-.about{padding:5rem 5%;}
-.about-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;}
-.about-visual{background:linear-gradient(160deg,var(--light),var(--light2));border-radius:20px;padding:2.5rem;display:flex;flex-direction:column;align-items:center;gap:1.2rem;}
-.about-stats{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;width:100%;}
-.about-stat{background:white;border-radius:12px;padding:1rem;text-align:center;box-shadow:0 4px 16px rgba(0,0,0,.05);}
-.as-val{font-family:'Unbounded',sans-serif;font-size:1.5rem;font-weight:900;color:var(--teal);}
-.as-lbl{font-size:.7rem;color:var(--gray);font-weight:500;margin-top:.2rem;}
-
-/* SERVICES */
-.services{padding:5rem 5%;background:var(--bg);}
-.services-inner{max-width:1200px;margin:0 auto;}
-.services-header{text-align:center;margin-bottom:3rem;}
-.services-header .section-sub{margin:0 auto;}
-.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
-.srv-card{background:white;border:1px solid var(--border);border-radius:16px;padding:1.8rem;transition:all .25s;position:relative;overflow:hidden;}
-.srv-card::after{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--teal),var(--green));transform:scaleX(0);transition:transform .3s;transform-origin:left;}
-.srv-card:hover{border-color:rgba(8,145,178,.3);box-shadow:0 12px 35px rgba(8,145,178,.09);transform:translateY(-4px);}
-.srv-card:hover::after{transform:scaleX(1);}
-.srv-icon{width:50px;height:50px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:1rem;}
-.srv-card h3{font-family:'Unbounded',sans-serif;font-size:.82rem;font-weight:700;margin-bottom:.45rem;color:var(--dark);}
-.srv-card p{font-size:.82rem;color:var(--gray);line-height:1.65;margin-bottom:.9rem;}
-.srv-link{color:var(--teal);font-size:.78rem;font-weight:700;text-decoration:none;display:flex;align-items:center;gap:5px;}
-.srv-link:hover{color:var(--teal3);}
-
-/* HOW */
-.how{padding:5rem 5%;}
-.how-inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center;}
-.how-steps{display:flex;flex-direction:column;gap:1.4rem;margin-top:1.4rem;}
-.how-step{display:flex;align-items:flex-start;gap:1rem;}
-.step-num{width:42px;height:42px;background:linear-gradient(135deg,var(--teal),var(--teal3));border-radius:50%;display:flex;align-items:center;justify-content:center;color:white;font-family:'Unbounded',sans-serif;font-size:.75rem;font-weight:900;flex-shrink:0;}
-.step-text h4{font-size:.9rem;font-weight:700;color:var(--dark);margin-bottom:.3rem;}
-.step-text p{font-size:.82rem;color:var(--gray);line-height:1.65;}
-.how-visual{background:var(--bg);border:1px solid var(--border);border-radius:20px;padding:1.5rem;display:flex;flex-direction:column;gap:.8rem;}
-.how-row{display:flex;align-items:center;gap:.8rem;background:white;border:1px solid var(--border);border-radius:10px;padding:.9rem 1rem;transition:all .2s;}
-.how-row:hover{border-color:var(--teal);box-shadow:0 4px 14px rgba(8,145,178,.08);}
-.hr-icon{font-size:20px;flex-shrink:0;}
-.hr-title{font-size:.85rem;font-weight:700;color:var(--dark);}
-.hr-sub{font-size:.72rem;color:var(--gray);}
-.hr-check{margin-left:auto;width:22px;height:22px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center;font-size:11px;color:white;flex-shrink:0;}
-.hr-last{border-color:rgba(16,185,129,.3);background:#f0fdf4;}
-
-/* TESTIMONIALS */
-.testi{padding:5rem 5%;background:var(--bg);}
-.testi-inner{max-width:1200px;margin:0 auto;}
-.testi-header{text-align:center;margin-bottom:3rem;}
-.testi-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
-.testi-card{background:white;border:1px solid var(--border);border-radius:16px;padding:1.8rem;transition:all .2s;}
-.testi-card:hover{border-color:rgba(8,145,178,.25);box-shadow:0 8px 24px rgba(8,145,178,.07);}
-.t-stars{color:var(--orange);font-size:.85rem;margin-bottom:.8rem;letter-spacing:2px;}
-.t-text{font-size:.87rem;color:var(--gray);line-height:1.78;font-style:italic;margin-bottom:1.2rem;}
-.t-author{display:flex;align-items:center;gap:.8rem;}
-.t-av{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--green));display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:.82rem;flex-shrink:0;}
-.t-name{font-size:.86rem;font-weight:700;color:var(--dark);}
-.t-role{font-size:.72rem;color:var(--gray2);}
-
-/* PRICING */
-.pricing{padding:5rem 5%;}
-.pricing-inner{max-width:1100px;margin:0 auto;text-align:center;}
-.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:2.5rem;}
-.price-card{background:white;border:1.5px solid var(--border);border-radius:20px;padding:2rem 1.8rem;text-align:left;position:relative;transition:all .22s;}
-.price-card:hover{transform:translateY(-5px);box-shadow:0 20px 50px rgba(0,0,0,.09);}
-.price-card.featured{border-color:var(--teal);background:linear-gradient(160deg,#f0f9ff,#fff);box-shadow:0 8px 30px rgba(8,145,178,.12);}
-.pop-badge{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,var(--teal),var(--green));color:white;font-size:.68rem;font-weight:700;padding:.28rem .9rem;border-radius:100px;white-space:nowrap;letter-spacing:.04em;}
-.plan-name{font-family:'Unbounded',sans-serif;font-size:.92rem;font-weight:900;color:var(--dark);margin-bottom:.2rem;}
-.plan-desc{font-size:.76rem;color:var(--gray);margin-bottom:1.2rem;font-weight:500;}
-.plan-price{font-family:'Unbounded',sans-serif;font-size:2.6rem;font-weight:900;color:var(--teal);line-height:1;}
-.plan-price small{font-size:.85rem;color:var(--gray);font-weight:400;font-family:'Inter',sans-serif;}
-.plan-period{font-size:.7rem;color:var(--gray2);margin-bottom:1.5rem;font-weight:500;}
-.plan-feats{list-style:none;display:flex;flex-direction:column;gap:.46rem;margin-bottom:1.8rem;}
-.plan-feats li{font-size:.8rem;color:var(--gray);display:flex;align-items:center;gap:7px;font-weight:500;}
-.plan-feats li::before{content:'✓';color:var(--green);font-weight:700;flex-shrink:0;}
-.plan-feats li.no{opacity:.3;}
-.plan-feats li.no::before{content:'✗';color:var(--gray2);}
-.p-btn{width:100%;padding:.8rem;border-radius:9px;font-size:.83rem;font-weight:700;cursor:pointer;border:none;transition:all .2s;text-align:center;text-decoration:none;display:block;font-family:'Inter',sans-serif;}
-.p-btn-out{background:transparent;border:1.5px solid var(--border);color:var(--text);}
-.p-btn-out:hover{border-color:var(--teal);color:var(--teal);}
-.p-btn-fill{background:linear-gradient(135deg,var(--teal),var(--teal3));color:white;box-shadow:0 4px 16px rgba(8,145,178,.28);}
-.p-btn-fill:hover{box-shadow:0 8px 24px rgba(8,145,178,.38);transform:translateY(-1px);}
-
-/* FAQ */
-.faq{padding:5rem 5%;background:var(--bg);}
-.faq-inner{max-width:800px;margin:0 auto;}
-.faq-header{text-align:center;margin-bottom:2.5rem;}
-.faq-list{display:flex;flex-direction:column;gap:.7rem;}
-.faq-item{background:white;border:1px solid var(--border);border-radius:12px;overflow:hidden;transition:border-color .2s;}
-.faq-item.open{border-color:rgba(8,145,178,.35);}
-.faq-q{padding:1rem 1.3rem;cursor:pointer;display:flex;align-items:center;justify-content:space-between;font-size:.88rem;font-weight:600;color:var(--dark);user-select:none;}
-.faq-icon{width:24px;height:24px;border-radius:50%;background:var(--bg);display:flex;align-items:center;justify-content:center;font-size:14px;color:var(--teal);transition:transform .3s;flex-shrink:0;}
-.faq-item.open .faq-icon{transform:rotate(45deg);background:var(--teal);color:white;}
-.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s;}
-.faq-item.open .faq-a{max-height:200px;padding:0 1.3rem 1rem;}
-.faq-a p{font-size:.84rem;color:var(--gray);line-height:1.75;}
-
-/* CTA FINAL */
-.cta-final{background:linear-gradient(135deg,var(--teal3),var(--dark));padding:5rem 5%;text-align:center;position:relative;overflow:hidden;}
-.cta-final::before{content:'';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:700px;height:700px;background:radial-gradient(circle,rgba(6,182,212,.08) 0%,transparent 70%);pointer-events:none;}
-.cta-final h2{font-family:'Unbounded',sans-serif;font-size:clamp(1.5rem,3vw,2.4rem);font-weight:900;color:white;margin-bottom:.9rem;position:relative;}
-.cta-final p{color:rgba(255,255,255,.65);font-size:.92rem;margin:0 auto 2rem;max-width:480px;position:relative;}
-.cta-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;position:relative;}
-.btn-white{background:white;color:var(--teal);padding:.85rem 2rem;border-radius:9px;font-size:.88rem;font-weight:700;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.18);transition:all .2s;display:inline-block;}
-.btn-white:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(0,0,0,.28);}
-.btn-out-white{background:transparent;color:white;padding:.85rem 2rem;border-radius:9px;font-size:.88rem;font-weight:600;text-decoration:none;border:1.5px solid rgba(255,255,255,.35);display:inline-block;transition:border-color .2s;}
-.btn-out-white:hover{border-color:white;}
-
-/* FOOTER */
-.footer{background:#060e1c;padding:4rem 5% 2rem;}
-.footer-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:3rem;max-width:1200px;margin:0 auto;padding-bottom:2.5rem;border-bottom:1px solid rgba(255,255,255,.07);}
-.footer-logo-text{font-family:'Unbounded',sans-serif;font-weight:900;font-size:1rem;color:white;}
-.footer-logo-text span{color:#06b6d4;}
-.footer-desc{font-size:.8rem;color:#475569;line-height:1.7;margin:.7rem 0 1.2rem;}
-.footer-contacts{display:flex;flex-direction:column;gap:.4rem;}
-.footer-contacts a{color:#06b6d4;font-size:.8rem;text-decoration:none;font-weight:500;}
-.f-col h4{font-size:.72rem;font-weight:700;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.1em;margin-bottom:.9rem;}
-.f-col ul{list-style:none;display:flex;flex-direction:column;gap:.45rem;}
-.f-col ul a{color:#64748b;font-size:.8rem;text-decoration:none;font-weight:500;transition:color .2s;}
-.f-col ul a:hover{color:#06b6d4;}
-.footer-bot{max-width:1200px;margin:0 auto;padding-top:1.5rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem;}
-.footer-bot p{font-size:.73rem;color:#334155;}
-.footer-bot-links{display:flex;gap:1.5rem;}
-.footer-bot-links a{font-size:.73rem;color:#334155;text-decoration:none;}
-.footer-bot-links a:hover{color:#06b6d4;}
-
-@media(max-width:1024px){
-  .hero,.promo-inner,.about-inner,.how-inner{flex-direction:column;}
-  .hero,.about-inner,.how-inner,.promo-inner{display:flex;flex-direction:column;}
-  .about-inner,.how-inner,.promo-inner{display:grid;grid-template-columns:1fr;}
-  .hero-visual{justify-content:center;}
-  .footer-top{grid-template-columns:1fr 1fr;}
-  .kpi-inner{grid-template-columns:repeat(2,1fr);}
-  .kpi-item{border-right:none;border-bottom:1px solid rgba(255,255,255,.07);}
-}
-@media(max-width:768px){
-  .nav-links{display:none;}
-  .services-grid,.pricing-grid,.testi-grid{grid-template-columns:1fr;}
-  .footer-top{grid-template-columns:1fr;}
-  .topbar-links{display:none;}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .sr{opacity:1;transform:none}}
+</style>
+<style>
+.pion{padding:40px 32px 110px}
+.pion-in{max-width:1240px;margin:0 auto;border-radius:34px;background:linear-gradient(135deg,#0E6B6A 0%,#0B4A55 55%,#0B1B2B 100%);color:#fff;padding:64px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:56px;align-items:center;position:relative;overflow:hidden}
+.pion-in:before{content:"";position:absolute;right:-160px;top:-160px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,rgba(127,209,199,.35),rgba(127,209,199,0) 65%);pointer-events:none}
+.pion-l{position:relative}
+.pion-badge{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:8px 16px;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#FDE7C2}
+.pion-dot{width:9px;height:9px;border-radius:50%;background:#E9A23B;box-shadow:0 0 0 0 rgba(233,162,59,.6);animation:pionP 1.8s infinite}
+@keyframes pionP{70%{box-shadow:0 0 0 10px rgba(233,162,59,0)}100%{box-shadow:0 0 0 0 rgba(233,162,59,0)}}
+.pion h2{font-size:52px;line-height:1.05;margin:22px 0 0;letter-spacing:-.01em}
+.pion-lead{font-size:18px;line-height:1.6;color:#CFE3E1;margin:20px 0 0;max-width:560px}
+.pion-list{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:16px}
+.pion-list li{display:flex;gap:14px;align-items:flex-start;color:#CFE3E1;line-height:1.5;font-size:15.5px}
+.pion-list b{display:block;color:#fff;font-size:16.5px}
+.pion-ok{flex:0 0 28px;height:28px;border-radius:50%;background:rgba(127,209,199,.2);color:#7FD1C7;display:flex;align-items:center;justify-content:center;font-weight:900}
+.pion-form{position:relative;background:#fff;color:var(--ink);border-radius:26px;padding:30px;box-shadow:0 40px 80px -40px rgba(0,0,0,.5)}
+.pion-form h3{margin:0;font-size:22px;font-weight:800}
+.pion-small{margin:4px 0 18px;color:var(--mute);font-size:14px}
+.pion-row{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+.pion-f{display:flex;flex-direction:column;gap:6px;margin-bottom:14px;font-size:13.5px;font-weight:700;color:var(--ink)}
+.pion-f input{border:1.5px solid #D5DDDA;border-radius:12px;padding:12px 14px;font:inherit;font-weight:500;font-size:15px;color:var(--ink);background:#fff;width:100%;box-sizing:border-box}
+.pion-f input:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 4px rgba(14,107,106,.15)}
+.pion-btn{width:100%;justify-content:center;margin-top:4px;border:0;cursor:pointer}
+.pion-legal{margin:12px 0 0;font-size:12.5px;color:var(--mute)}
+.pion .ps-msg{margin-top:10px;font-size:14px}
+@media (max-width:1024px){.pion-in{grid-template-columns:1fr;padding:48px 32px}.pion h2{font-size:42px}}
+@media (max-width:640px){.pion{padding:20px 16px 70px}.pion-in{padding:36px 20px;border-radius:24px;gap:32px}.pion h2{font-size:34px}.pion-row{grid-template-columns:1fr}.pion-form{padding:22px}}
+.band{direction:ltr}.band .mq span{unicode-bidi:isolate}
+@media (max-width:640px){.band{padding:6px 0}.band .mq{font-size:14px!important;gap:24px;animation-duration:32s}}
+</style>
+<style>
+.trial-big{display:inline-flex;align-items:center;gap:16px;margin-top:30px;padding:14px 22px 14px 18px;border-radius:20px;background:linear-gradient(135deg,rgba(14,107,106,.1),rgba(127,209,199,.18));border:1.5px solid rgba(14,107,106,.25);max-width:100%;box-sizing:border-box}
+.hero .wrap>div{min-width:0}
+.trial-big b{white-space:nowrap;font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:400;font-size:58px;line-height:1;color:var(--acc);letter-spacing:-.02em}
+.trial-big strong{display:block;font-size:21px;font-weight:800;color:var(--ink)}
+.trial-big small{display:block;font-size:13.5px;color:var(--mute);font-weight:600;margin-top:2px}
+.pion-stats{display:flex;gap:14px;margin-top:24px;flex-wrap:wrap}
+.pion-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:18px;padding:14px 20px;min-width:150px}
+.pion-stats b{display:block;font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:400;font-size:48px;line-height:1;color:#FDE7C2}
+.pion-stats span{display:block;margin-top:6px;font-size:14px;font-weight:700;color:#CFE3E1}
+@media (max-width:640px){.trial-big{gap:12px;padding:12px 16px}.trial-big b{font-size:44px}.trial-big strong{font-size:17px}.pion-stats b{font-size:38px}.pion-stats div{min-width:0;flex:1}}
+</style>
+<style>
+/* Typographie professionnelle : Plus Jakarta Sans (titres) + Inter (texte) */
+.serif,.trial-big b,.pion-stats b{font-weight:800!important;letter-spacing:-.03em;font-style:normal}
+.hero h1{font-size:64px;line-height:1.06;letter-spacing:-.035em}.hero h1 em{font-style:normal}
+.h2,.net h2,.cta h2{font-size:46px!important;line-height:1.1!important;letter-spacing:-.03em!important}
+.pion h2{font-size:42px;line-height:1.12;letter-spacing:-.03em}
+.band .mq{font-style:normal;font-weight:600;font-size:15px!important;letter-spacing:.01em}
+.trial-big b{font-size:48px}.pion-stats b{font-size:40px}
+.kpi b{font-weight:800;letter-spacing:-.02em}
+@media (max-width:1024px){.hero h1{font-size:52px}}
+@media (max-width:640px){.hero h1{font-size:40px!important;line-height:1.1}.h2,.net h2,.cta h2{font-size:32px!important}.pion h2{font-size:30px}.band .mq{font-size:13px!important}.trial-big b{font-size:38px}.pion-stats b{font-size:32px}}
+</style>
+<style>
+/* Page fournisseurs : même structure que l'accueil, accent violet des fournisseurs */
+.fo{--v:#5B4BDB;--v2:#4636B8;--vl:#C4B5FD;--vbg:#F1EEFF}
+.fo .hero h1 em{color:var(--v)}
+.fo .btn-p{background:var(--v);box-shadow:0 10px 30px rgba(91,75,219,.35)}
+.fo .btn-p:hover{background:var(--v2);box-shadow:0 16px 40px rgba(91,75,219,.45)}
+.fo .btn-g:hover{border-color:var(--v);color:var(--v)}
+.fo .ticks svg{color:var(--v)}
+.fo .trial-big{background:linear-gradient(135deg,rgba(91,75,219,.1),rgba(196,181,253,.22));border-color:rgba(91,75,219,.25)}
+.fo .trial-big b{color:var(--v)}
+.fo .eyebrow{color:var(--v)}
+.fo .ico{background:var(--vbg);color:var(--v)}
+.fo .card:hover{border-color:#CFC6FB}
+.fo .card:hover .ico{background:var(--v);color:#fff}
+.fo .card.dark{background:linear-gradient(135deg,#1B1740 0%,#2A2470 60%,#3B2F8F 100%);border-color:#2A2470}
+.fo .card.dark .ico{background:rgba(196,181,253,.16);color:var(--vl)}
+.fo .card.dark p{color:#CFC9F2}
+.fo .card.dark .mini small{color:#BDB5EA}
+.fo .step:hover .t{background:var(--v)}
+.fo .tl::before{background:linear-gradient(90deg,#CFC6FB,var(--v),#CFC6FB)}
+.fo .step .t{font-size:13px}
+.fo .faq summary span{color:var(--v)}
+.fo-pion{background:linear-gradient(135deg,#2A2470 0%,#1F1A55 55%,#0B1B2B 100%)!important}
+.fo-pion:before{background:radial-gradient(circle,rgba(167,139,250,.4),rgba(167,139,250,0) 65%)!important}
+.fo .pion-badge{color:#E4DDFF}
+.fo .pion-dot{background:#A78BFA;animation:none;box-shadow:0 0 0 4px rgba(167,139,250,.25)}
+.fo .pion-lead,.fo .pion-list li{color:#D6D0F5}
+.fo .pion-ok{background:rgba(196,181,253,.2);color:var(--vl)}
+.fo .pion-f input:focus{border-color:var(--v);box-shadow:0 0 0 4px rgba(91,75,219,.15)}
+.fo .pion-legal a{color:var(--v)}
+.fo .pion-row{align-items:end}
+.fo-cgu{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--mute);margin:2px 0 14px;line-height:1.45}
+.fo-cgu input{margin-top:2px;width:18px;height:18px;accent-color:var(--v);flex-shrink:0}
+.fo .ps-msg.ok{color:#0E6B6A}.fo .ps-msg.err{color:#C0392B}
+.fo-final{background:linear-gradient(135deg,#3B2F8F,#1B1740)!important}
+.fo-final p{color:#DCD6F7!important}
+/* visuel du héros : l'espace fournisseur */
+.fo-vis{position:relative;height:540px}
+.fo-screen{position:absolute;inset:20px 10px 0 30px;animation:floaty 7s ease-in-out infinite;background:#fff;border-radius:24px;border:1px solid #E2DEF5;box-shadow:0 50px 90px -30px rgba(27,23,64,.35);overflow:hidden;display:flex;flex-direction:column}
+.fo-top{display:flex;align-items:center;gap:7px;padding:14px 18px;border-bottom:1px solid #EEEAF8;background:#FAF9FF}
+.fo-top i{width:10px;height:10px;border-radius:50%;background:#E2DEF5}
+.fo-top i:first-child{background:#FCA5A5}.fo-top i:nth-child(2){background:#FCD34D}.fo-top i:nth-child(3){background:#86EFAC}
+.fo-top span{margin-left:10px;font-size:13px;font-weight:700;color:#4A4380}
+.fo-body{flex:1;padding:20px;display:flex;flex-direction:column;gap:16px;min-height:0}
+.fo-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.fo-kpis div{border-radius:14px;padding:12px 14px}
+.fo-kpis small{display:block;font-size:10px;font-weight:800;letter-spacing:.06em;color:#4A5D6E}
+.fo-kpis b{display:block;font-family:'Plus Jakarta Sans',system-ui,sans-serif;font-weight:800;font-size:26px;letter-spacing:-.02em;color:var(--ink);margin-top:2px}
+.fo-kpis em{font-style:normal;font-size:12px;font-weight:700;color:#0E6B6A}
+.fo-ad{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);border:1px solid #EEEAF8;border-radius:18px;overflow:hidden}
+.fo-ph{position:relative;background:linear-gradient(135deg,#C7D2FE 0%,#E9D5FF 55%,#FBCFE8 100%);display:grid;place-items:center}
+.fo-ph svg{width:78%;height:auto}
+.fo-ph .acc{position:absolute;top:12px;left:12px;background:#FF6B35;color:#fff;font-weight:800;font-size:13px;padding:5px 12px;border-radius:999px;box-shadow:0 6px 16px rgba(255,107,53,.38)}
+.fo-ad-c{padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.fo-ad-c .qui{display:flex;align-items:center;gap:8px;font-size:12.5px;color:#64748b}
+.fo-ad-c .qui b{color:var(--ink)}
+.fo-ad-c .qui i{width:26px;height:26px;border-radius:50%;background:var(--vbg);color:var(--v);display:grid;place-items:center;font-style:normal;font-weight:800;font-size:11px;flex-shrink:0}
+.fo-ad-c h4{margin:2px 0 0;font-size:16px;line-height:1.3;color:var(--ink)}
+.fo-bars{flex:1;min-height:60px;display:flex;align-items:flex-end;gap:7px;padding-top:6px}
+.fo-bars i{flex:1;border-radius:6px 6px 2px 2px;background:linear-gradient(180deg,#A78BFA,#5B4BDB);transform-origin:bottom;animation:grow 1.4s cubic-bezier(.2,.7,.2,1) both}
+.fo-bars i:nth-child(2){animation-delay:.08s}.fo-bars i:nth-child(3){animation-delay:.16s}.fo-bars i:nth-child(4){animation-delay:.24s}.fo-bars i:nth-child(5){animation-delay:.32s}.fo-bars i:nth-child(6){animation-delay:.4s}.fo-bars i:nth-child(7){animation-delay:.48s}
+.fo-ad-c .bas{display:flex;align-items:center;justify-content:space-between;font-size:12px;color:#64748b}
+.fo-ad-c .bas em{font-style:normal;background:var(--v);color:#fff;font-weight:700;padding:7px 14px;border-radius:999px}
+.fo-toast{left:-10px;bottom:-14px}
+.fo-toast .b{background:var(--v)}
+.fo-star{flex-direction:column;gap:2px;color:var(--v);right:-6px;top:-4px}
+.fo-star span{font-size:22px;font-weight:800;color:#E9A23B}
+.fo-star small{font-size:12px;color:var(--mute);font-weight:600}
+[dir=rtl] .fo-toast{left:auto;right:-10px}
+[dir=rtl] .fo-ph .acc{left:auto;right:12px}
+@media (max-width:1024px){.fo-vis{height:470px;max-width:620px}}
+@media (max-width:640px){
+ .fo-vis{height:440px}.fo-screen{inset:10px 0 0 0}.fo-body{padding:14px;gap:12px}
+ .fo-kpis{gap:8px}.fo-kpis div{padding:10px}.fo-kpis b{font-size:19px}.fo-kpis small{font-size:8.5px}.fo-kpis em{font-size:10.5px}
+ .fo-ad{grid-template-columns:1fr;grid-template-rows:120px minmax(0,1fr)}.fo-ph svg{width:44%}
+ .fo-toast{left:8px;right:8px;bottom:8px}.fo-star{display:none}
+ .fo .step .t{font-size:12px}
 }
 </style>
 
-
-<meta property="og:image" content="https://mapharmastock.com/assets/og-zili-pharma.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:image" content="https://mapharmastock.com/assets/og-zili-pharma.jpg"><link rel="stylesheet" href="/assets/ps-site.css?v=18"><script type="application/ld+json" data-ps-org="">{"@context":"https://schema.org","@type":"Organization","name":"ZILI Pharma","url":"https://mapharmastock.com/","logo":"https://mapharmastock.com/assets/og-zili-pharma.jpg","contactPoint":{"@type":"ContactPoint","telephone":"+33638557513","contactType":"customer service","availableLanguage":["French","Arabic"]}}</script><link rel="stylesheet" href="/assets/ps-theme.css?v=8"><meta name="ps-title-ar" content="هل أنت مورّد؟ اعرض منتجاتك على الصيدليات — ZILI Pharma"><meta name="ps-desc-ar" content="تجار الجملة والمختبرات: أنشئوا مجانا فضاء المورد على ZILI Pharma وانشروا عروضكم وجديدكم لدى صيدليات المغرب."><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://mapharmastock.com/"},{"@type":"ListItem","position":2,"name":"Fournisseurs","item":"https://mapharmastock.com/fournisseurs/"}]}</script><link rel="icon" type="image/svg+xml" href="/assets/zili-pharma-icone.svg"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Actualités ZILI Pharma" href="/blog/feed.xml"><link rel="icon" type="image/svg+xml" href="/assets/zili-pharma-icone.svg"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 </head>
 <body>
+<script>document.documentElement.classList.add('js')</script>
+
+<div class="band" aria-label="Points forts">
+<div class="mq serif">
+<span data-ar="حساب مجاني">Compte gratuit</span><i>✦</i><span data-ar="طلبيات مباشرة من الصيدليات">Commandes en direct des pharmacies</span><i>✦</i><span data-ar="إعلانات بالصور">Annonces en photos</span><i>✦</i><span data-ar="تحرير بالذكاء الاصطناعي">Rédaction par l'IA</span><i>✦</i><span data-ar="مشاهدات ونقرات">Vues et clics mesurés</span><i>✦</i><span data-ar="تقييمات الصيدليات">Avis des pharmacies</span><i>✦</i><span data-ar="الفرنسية والعربية">Français et arabe</span><i>✦</i>
+<span data-ar="حساب مجاني">Compte gratuit</span><i>✦</i><span data-ar="طلبيات مباشرة من الصيدليات">Commandes en direct des pharmacies</span><i>✦</i><span data-ar="إعلانات بالصور">Annonces en photos</span><i>✦</i><span data-ar="تحرير بالذكاء الاصطناعي">Rédaction par l'IA</span><i>✦</i><span data-ar="مشاهدات ونقرات">Vues et clics mesurés</span><i>✦</i><span data-ar="تقييمات الصيدليات">Avis des pharmacies</span><i>✦</i><span data-ar="الفرنسية والعربية">Français et arabe</span><i>✦</i>
+</div>
+</div>
 
 <!-- MENU ZILI Pharma (commun à toutes les pages, posé par vitrine_menu.py) -->
 <header class="psn">
@@ -366,7 +358,7 @@ nav{position:sticky;top:0;z-index:200;background:#0c1a2e;box-shadow:0 2px 20px r
 <div class="psn-mm-item"><a href="/#carte" data-ar="الشبكة">Réseau</a></div>
 <div class="psn-mm-item"><a href="/#pionnieres" data-ar="عرض أول 30 صيدلية">Offre 30 premières pharmacies</a></div>
 <div class="psn-mm-item"><a href="/offres.html" data-ar="العروض">Offres</a></div>
-<div class="psn-mm-item"><a href="/fournisseurs/" aria-current="page" data-ar="فضاء الموردين">Espace fournisseurs</a></div>
+<div class="psn-mm-item"><a href="/fournisseurs/" data-ar="فضاء الموردين">Espace fournisseurs</a></div>
 <div class="psn-mm-item"><a href="/pharmacie-de-garde/" data-ar="صيدليات الحراسة">Pharmacies de garde</a></div>
 <div class="psn-mm-item"><a href="/guides/" data-ar="الأدلة">Guides</a></div>
 <div class="psn-mm-item"><a href="/blog/" data-ar="المستجدات">Actualités</a></div>
@@ -377,119 +369,190 @@ nav{position:sticky;top:0;z-index:200;background:#0c1a2e;box-shadow:0 2px 20px r
 <script>function psMenu(f){var m=document.getElementById('mobileMenu'),h=document.getElementById('hamburger');if(!m||!h)return;var o=typeof f==='boolean'?f:!m.classList.contains('open');m.classList.toggle('open',o);h.classList.toggle('active',o);h.setAttribute('aria-expanded',o);document.documentElement.style.overflow=o?'hidden':'';}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('#mobileMenu a');if(a)psMenu(false);});document.addEventListener('keydown',function(e){if(e.key==='Escape')psMenu(false);});</script>
 <!-- /MENU ZILI Pharma -->
 
-<!-- HERO -->
-<main id="contenu">
-<style>
-  .fo-hero{background:linear-gradient(135deg,#f5f3ff 0%,#eef2ff 55%,#f8fafc 100%)}
-  .fo-hero .fo-tag{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#5B5BD6;background:#e9e7ff;padding:6px 14px;border-radius:999px;margin-bottom:14px}
-  .fo-points{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:18px;color:#334155;font-size:.95rem;font-weight:600}
-  .fo-points span{display:inline-flex;align-items:center;gap:8px}
-  .fo-points i{width:22px;height:22px;border-radius:50%;background:#5B5BD6;color:#fff;display:inline-grid;place-items:center;font-style:normal;font-size:.75rem;font-weight:900}
-  #ps-fournisseur .ps-btn-p{background:#5B5BD6;border-color:#5B5BD6}
-  #ps-fournisseur .ps-btn-p:hover{background:#4a4ac4;border-color:#4a4ac4}
-  #ps-fournisseur input:focus{border-color:#5B5BD6;box-shadow:0 0 0 3px rgba(91,91,214,.15)}
-  .fo-ok{background:#e9e7ff!important;color:#5B5BD6!important}
-  .fo-etapes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;counter-reset:fo}
-  .fo-etape{position:relative;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:24px 22px 22px;box-shadow:0 1px 3px rgba(15,23,42,.05)}
-  .fo-etape::before{counter-increment:fo;content:counter(fo);display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:#5B5BD6;color:#fff;font-weight:900;margin-bottom:14px}
-  .fo-etape h3{font-size:1.08rem;margin:0 0 6px;color:#0c1a2e}
-  .fo-etape p{margin:0;color:#64748b;font-size:.94rem;line-height:1.6}
-  .fo-apercu{background:#fff;border:1px solid #e2e8f0;border-radius:20px;overflow:hidden;box-shadow:0 18px 44px rgba(91,91,214,.14);max-width:360px}
-  .fo-apercu .ph{position:relative;aspect-ratio:16/10;background:linear-gradient(135deg,#c7d2fe 0%,#e9d5ff 55%,#fbcfe8 100%);display:grid;place-items:center}
-  .fo-apercu .ph svg{width:46%;height:auto;opacity:.92}
-  .fo-apercu .acc{position:absolute;top:12px;inset-inline-start:12px;background:#FF6B35;color:#fff;font-weight:700;font-size:.78rem;padding:5px 12px;border-radius:999px;box-shadow:0 4px 14px rgba(255,107,53,.38)}
-  .fo-apercu .corps{padding:16px 18px 18px}
-  .fo-apercu .qui{display:flex;align-items:center;gap:8px;font-size:.86rem;color:#64748b}
-  .fo-apercu .qui b{color:#0f172a}
-  .fo-apercu .qui i{width:28px;height:28px;border-radius:50%;background:#e9e7ff;color:#5B5BD6;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:.72rem}
-  .fo-apercu h4{margin:10px 0 6px;font-size:1.05rem;line-height:1.3;color:#0f172a}
-  .fo-apercu p{margin:0;color:#64748b;font-size:.9rem;line-height:1.5}
-  .fo-apercu .bas{display:flex;align-items:center;justify-content:space-between;margin-top:14px;font-size:.78rem;color:#64748b}
-  .fo-apercu .bas em{font-style:normal;background:#5B5BD6;color:#fff;font-weight:700;padding:7px 14px;border-radius:999px}
-  @media (max-width:860px){.fo-etapes{grid-template-columns:1fr}.fo-apercu{max-width:none}}
-</style>
-<section class="ps-hero fo-hero"><div class="ps-in">
-  <div class="ps-crumb"><a href="/" data-ar="الرئيسية">Accueil</a> › <span data-ar="الموردون">Fournisseurs</span></div>
-  <div class="fo-tag" data-ar="تجار الجملة · المختبرات">Grossistes · Laboratoires</div>
-  <h1 data-ar="هل أنت مورّد؟ اعرض منتجاتك على الصيدليات">Vous êtes fournisseur ? Présentez vos offres aux pharmacies</h1>
-  <p data-ar="انشر عروضك وجديدك داخل ZILI Pharma، برنامج التدبير الذي يفتحه الصيادلة كل يوم. صور، عبارة ترويجية، ورابط نحو عرضك: يظهر إعلانك فور تأكيده من طرف فريقنا.">Publiez vos promotions et vos nouveautés dans ZILI Pharma, le logiciel de gestion que les pharmaciens ouvrent chaque jour. Photos, phrase d'accroche, lien vers votre offre : votre annonce est en ligne dès sa validation par notre équipe.</p>
-  <div class="fo-points">
-    <span><i>✓</i><span data-ar="حساب مجاني">Compte gratuit</span></span>
-    <span><i>✓</i><span data-ar="إعلانات يؤكدها فريقنا">Annonces validées par notre équipe</span></span>
-    <span><i>✓</i><span data-ar="قياس المشاهدات والنقرات">Vues et clics mesurés</span></span>
-    <span><i>✓</i><span data-ar="تقييمات الصيدليات">Avis des pharmacies</span></span>
-  </div>
-  <div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap">
-    <a class="ps-btn ps-btn-p" href="#ps-fournisseur" style="background:#5B5BD6;border-color:#5B5BD6;color:#fff" data-ar="أنشئ فضاء المورد">Créer mon espace fournisseur</a>
-    <a class="ps-btn ps-btn-o" href="https://app.mapharmastock.com/login?espace=fournisseur" data-ar="لدي حساب: تسجيل الدخول">J'ai déjà un compte : me connecter</a>
-  </div>
-</div></section>
+<main id="contenu" class="fo">
+<section class="hero">
+<div class="glow" style="top:-180px;right:-160px;width:640px;height:640px;background:radial-gradient(circle,rgba(167,139,250,.42),rgba(167,139,250,0) 65%)"></div>
+<div class="glow" style="bottom:-220px;left:-200px;width:560px;height:560px;background:radial-gradient(circle,rgba(127,209,199,.28),rgba(127,209,199,0) 65%)"></div>
+<div class="wrap">
+<div>
+<div class="pill rv"><span class="dot"></span><span data-ar="فضاء الموردين · تجار الجملة والمختبرات">Espace fournisseurs · grossistes &amp; laboratoires</span></div>
+<h1 class="serif rv d1" data-ar="عروضك،&lt;br&gt;&lt;em&gt;أمام&lt;/em&gt; صيدليات المغرب.">Vos offres,<br><em>devant</em> les pharmacies du Maroc.</h1>
+<p class="lead rv d2" data-ar="انشر عروضك وجديدك داخل ZILI Pharma، البرنامج الذي يفتحه الصيادلة كل يوم لتدبير مخزونهم وطلبياتهم. استقبل طلبياتهم مباشرة، وتابع النتائج واقرأ تقييماتهم.">Publiez vos promotions et nouveautés dans ZILI Pharma, le logiciel que les pharmaciens ouvrent chaque jour pour gérer leur stock et leurs commandes. Recevez leurs commandes en direct, suivez vos résultats et lisez leurs avis.</p>
+<div class="trial-big rv d3"><b data-ar="0 درهم">0 DH</b><span><strong data-ar="حساب مورد مجاني">compte fournisseur gratuit</strong><small data-ar="بدون التزام · مفعّل خلال 24 ساعة">sans engagement · activé sous 24 h</small></span></div>
+<div class="ctas rv d3">
+<a class="btn btn-p" href="#inscription"><span data-ar="أنشئ فضاء المورد">Créer mon espace fournisseur</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a class="btn btn-g" href="https://app.mapharmastock.com/login?espace=fournisseur" data-ar="لدي حساب: تسجيل الدخول">J'ai déjà un compte</a>
+</div>
+<div class="ticks rv d4">
+<span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="إعلانات بالصور">Annonces en photos</span></span>
+<span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="طلبيات مباشرة">Commandes en direct</span></span>
+<span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="بالفرنسية والعربية">En français et en arabe</span></span>
+</div>
+</div>
+<div class="fo-vis rv d2" aria-hidden="true">
+<div class="fo-screen">
+<div class="fo-top"><i></i><i></i><i></i><span data-ar="فضاء المورد">Espace fournisseur</span></div>
+<div class="fo-body">
+<div class="fo-kpis">
+<div style="background:#F1EEFF"><small data-ar="المشاهدات">VUES</small><b>2 418</b><em>+32 %</em></div>
+<div style="background:#E9F5F3"><small data-ar="النقرات">CLICS</small><b>386</b><em>+18 %</em></div>
+<div style="background:#FFF4E5"><small data-ar="الطلبيات">COMMANDES</small><b>27</b><em data-ar="هذا الشهر">ce mois</em></div>
+</div>
+<div class="fo-ad">
+<div class="fo-ph"><span class="acc">−20 %</span>
+<svg viewBox="0 0 200 130" fill="none"><rect x="62" y="34" width="44" height="84" rx="10" fill="#fff"/><rect x="72" y="16" width="24" height="20" rx="5" fill="#fff"/><rect x="62" y="62" width="44" height="30" fill="#5B4BDB" opacity=".85"/><rect x="118" y="58" width="56" height="60" rx="8" fill="#fff" opacity=".92"/><rect x="128" y="72" width="36" height="6" rx="3" fill="#5B4BDB"/><rect x="128" y="86" width="24" height="6" rx="3" fill="#C4B5FD"/><rect x="24" y="74" width="28" height="44" rx="8" fill="#fff" opacity=".85"/></svg>
+</div>
+<div class="fo-ad-c">
+<div class="qui"><i>VS</i><span><b data-ar="شركتك">Votre société</b> · <span data-ar="الدار البيضاء">Casablanca</span></span></div>
+<h4 data-ar="عرض الشتاء على مجموعة الفيتامينات">Offre hiver sur la gamme vitamines</h4>
+<div class="fo-bars"><i style="height:38%"></i><i style="height:52%"></i><i style="height:46%"></i><i style="height:70%"></i><i style="height:62%"></i><i style="height:84%"></i><i style="height:100%"></i></div>
+<div class="bas"><span data-ar="إلى غاية 31/12">Jusqu'au 31/12</span><em data-ar="اطلب">Commander</em></div>
+</div>
+</div>
+</div>
+</div>
+<div class="toast fo-toast"><span class="b"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg></span><span><strong data-ar="طلبية جديدة · صيدلية الأطلس">Nouvelle commande · Pharmacie Atlas</strong><small data-ar="12 علبة · الرباط · منذ دقيقتين">12 boîtes · Rabat · il y a 2 min</small></span></div>
+<div class="langchip fo-star"><span>★ 4,8</span><small data-ar="تقييمات الصيدليات">avis des pharmacies</small></div>
+</div>
+</div>
+</section>
 
-<section class="ps-sec" style="padding-top:36px"><div class="ps-in ps-pion" style="align-items:start">
-  <form class="ps-form" id="ps-fournisseur" novalidate="" style="box-shadow:var(--ps-shadow,0 4px 16px rgba(15,23,42,.06));border:1px solid var(--border,#e2e8f0)">
-    <h3 data-ar="إنشاء حساب المورد">Créer mon compte fournisseur</h3>
-    <p class="ps-small" data-ar="مجاني وبدون التزام. يُفعَّل حسابك بعد تحقق سريع من فريق ZILI Pharma (خلال 24 ساعة عمل).">Gratuit et sans engagement. Votre compte est activé après une rapide vérification par l'équipe ZILI Pharma (sous 24 h ouvrées).</p>
-    <div class="ps-field"><label for="f-societe" data-ar="اسم الشركة">Nom de la société</label><input id="f-societe" name="raisonSociale" required="" maxlength="160" autocomplete="organization" placeholder="Laboratoires ... / Société ..."></div>
-    <div class="ps-row">
-      <div class="ps-field"><label for="f-contact" data-ar="اسمك">Votre nom</label><input id="f-contact" name="contactNom" maxlength="120" autocomplete="name"></div>
-      <div class="ps-field"><label for="f-ville" data-ar="المدينة">Ville</label><input id="f-ville" name="ville" maxlength="80" list="f-villes" autocomplete="address-level2"></div>
-    </div>
-    <datalist id="f-villes"><option value="Casablanca"></option><option value="Rabat"></option><option value="Marrakech"></option><option value="Fès"></option><option value="Tanger"></option><option value="Agadir"></option><option value="Oujda"></option><option value="Meknès"></option><option value="Kénitra"></option><option value="Tétouan"></option><option value="Salé"></option><option value="El Jadida"></option><option value="Béni Mellal"></option><option value="Nador"></option></datalist>
-    <div class="ps-row">
-      <div class="ps-field"><label for="f-email" data-ar="البريد الإلكتروني (للدخول)">Email (identifiant de connexion)</label><input id="f-email" name="email" type="email" required="" maxlength="200" autocomplete="email"></div>
-      <div class="ps-field"><label for="f-tel" data-ar="الهاتف">Téléphone</label><input id="f-tel" name="telephone" type="tel" required="" maxlength="40" autocomplete="tel" placeholder="05 22 12 34 56"></div>
-    </div>
-    <div class="ps-field"><label for="f-site" data-ar="الموقع الإلكتروني (اختياري)">Site web (facultatif)</label><input id="f-site" name="siteWeb" maxlength="300" autocomplete="url" placeholder="www.votre-societe.ma"></div>
-    <div class="ps-row">
-      <div class="ps-field"><label for="f-mdp" data-ar="كلمة المرور (10 أحرف على الأقل)">Mot de passe (10 caractères min.)</label><input id="f-mdp" name="motDePasse" type="password" required="" minlength="10" maxlength="100" autocomplete="new-password"></div>
-      <div class="ps-field"><label for="f-mdp2" data-ar="تأكيد كلمة المرور">Confirmer le mot de passe</label><input id="f-mdp2" type="password" required="" minlength="10" maxlength="100" autocomplete="new-password"></div>
-    </div>
-    <div class="ps-hp" aria-hidden="true"><label>Fax<input name="fax" tabindex="-1" autocomplete="off"></label></div>
-    <label style="display:flex;gap:10px;align-items:flex-start;font-size:.88rem;color:#475569;margin:6px 0 14px"><input type="checkbox" id="f-cgu" required="" style="margin-top:3px;width:18px;height:18px;accent-color:#5B5BD6"> <span data-ar="أوافق على أن يتصل بي فريق ZILI Pharma بخصوص حساب المورد.">J'accepte d'être contacté par l'équipe ZILI Pharma au sujet de mon compte fournisseur.</span></label>
-    <button type="submit" class="ps-btn ps-btn-p ps-btn-block" data-ar="← أنشئ حساب المورد">Créer mon compte fournisseur →</button>
-    <div class="ps-msg" role="status" aria-live="polite"></div>
-    <p class="ps-legal" data-ar="لديك حساب؟ &lt;a href=&quot;https://app.mapharmastock.com/login?espace=fournisseur&quot;&gt;الدخول إلى فضاء المورد&lt;/a&gt;">Déjà un compte ? <a href="https://app.mapharmastock.com/login?espace=fournisseur">Se connecter à l'espace fournisseur</a></p>
-  </form>
-  <div>
-    <ul class="ps-avantages" style="color:#334155">
-      <li><span class="ps-ok fo-ok">✓</span><span data-ar="&lt;b&gt;أمام الصيادلة كل يوم&lt;/b&gt;تظهر إعلاناتك داخل البرنامج الذي يستعملونه لتدبير المخزون والطلبيات.">
-        <b>Devant les pharmaciens, chaque jour</b>Vos annonces s'affichent dans le logiciel qu'ils utilisent pour gérer leur stock et leurs commandes.</span></li>
-      <li><span class="ps-ok fo-ok">✓</span><span data-ar="&lt;b&gt;إعلان جاهز في دقيقتين&lt;/b&gt;صور، عنوان، عبارة ترويجية ورابط نحو موقعك أو كتالوجك.">
-        <b>Une annonce prête en deux minutes</b>Photos, titre, phrase d'accroche et lien vers votre site, votre catalogue ou votre bon de commande.</span></li>
-      <li><span class="ps-ok fo-ok">✓</span><span data-ar="&lt;b&gt;مدة تختارها&lt;/b&gt;7 أو 15 أو 30 يوما: يختفي الإعلان تلقائيا عند انتهائها ويمكنك إعادة نشره.">
-        <b>Une durée que vous choisissez</b>7, 15 ou 30 jours : l'annonce disparaît toute seule à la fin, et vous pouvez la republier.</span></li>
-      <li><span class="ps-ok fo-ok">✓</span><span data-ar="&lt;b&gt;فضاء موثوق&lt;/b&gt;كل حساب وكل إعلان يؤكده فريقنا قبل النشر.">
-        <b>Un espace de confiance</b>Chaque compte et chaque annonce sont validés par notre équipe avant publication.</span></li>
-      <li><span class="ps-ok fo-ok">✓</span><span data-ar="&lt;b&gt;نتائج قابلة للقياس&lt;/b&gt;عدد المشاهدات والنقرات لكل إعلان.">
-        <b>Des résultats mesurés</b>Nombre de vues et de clics pour chacune de vos annonces.</span></li>
-      <li><span class="ps-ok fo-ok">✓</span><span data-ar="&lt;b&gt;تقييمات الصيدليات&lt;/b&gt;نجوم وتعليقات على شركتكم، ويمكنكم الرد عليها.">
-        <b>Les avis des pharmacies</b>Étoiles et commentaires sur votre société, auxquels vous pouvez répondre.</span></li>
-    </ul>
-    <div class="fo-apercu" aria-hidden="true">
-      <div class="ph"><span class="acc" data-ar="خصم حتى 20%">Jusqu'à -20 %</span>
-        <svg viewBox="0 0 200 130" fill="none"><rect x="62" y="34" width="44" height="84" rx="10" fill="#fff"/><rect x="72" y="16" width="24" height="20" rx="5" fill="#fff"/><rect x="62" y="62" width="44" height="30" fill="#5B5BD6" opacity=".85"/><rect x="118" y="58" width="56" height="60" rx="8" fill="#fff" opacity=".92"/><rect x="128" y="72" width="36" height="6" rx="3" fill="#5B5BD6"/><rect x="128" y="86" width="24" height="6" rx="3" fill="#c4b5fd"/><rect x="24" y="74" width="28" height="44" rx="8" fill="#fff" opacity=".85"/></svg>
-      </div>
-      <div class="corps">
-        <div class="qui"><i>VS</i><span><b><span data-ar="شركتك">Votre société</span></b> · <span data-ar="الدار البيضاء">Casablanca</span></span></div>
-        <h4 data-ar="عرضك كما يراه الصيادلة">Votre offre, telle que les pharmaciens la voient</h4>
-        <p data-ar="صورة، عنوان، بضعة أسطر، وزر نحو موقعك.">Une photo, un titre, quelques lignes, et un bouton vers votre site.</p>
-        <div class="bas"><span data-ar="إلى غاية 30/11">Jusqu'au 30/11</span><em data-ar="شاهد العرض">Voir l'offre</em></div>
-      </div>
-    </div>
-  </div>
-</div></section>
+<section class="stats">
+<div class="wrap">
+<div class="stat sr"><b class="serif" data-ar="0 درهم">0 DH</b><p data-ar="لإنشاء حسابك ونشر إعلاناتك">pour créer votre compte et publier vos annonces</p></div>
+<div class="stat sr"><b class="serif" data-ar="24 س">24 h</b><p data-ar="لتفعيل حسابك بعد تحقق فريقنا">pour activer votre compte après vérification par notre équipe</p></div>
+<div class="stat sr"><b class="serif">FR · ع</b><p data-ar="إعلانات بالفرنسية والعربية، مع ترجمة تلقائية">annonces en français et en arabe, avec traduction automatique</p></div>
+<div class="stat sr"><b class="serif" data-ar="7 · 15 · 30">7 · 15 · 30</b><p data-ar="يوما من النشر، حسب اختيارك">jours de publication, au choix, et republiables</p></div>
+</div>
+</section>
 
-<section class="ps-sec ps-bg" style="background:#f8fafc"><div class="ps-in">
-  <div class="ps-center">
-    <div class="ps-tag" style="color:#5B5BD6;background:#e9e7ff" data-ar="كيف يعمل">Comment ça marche</div>
-    <h2 class="ps-h2" data-ar="ثلاث خطوات وتصبح عروضك أمام الصيدليات">Trois étapes, et vos offres sont devant les pharmacies</h2>
-  </div>
-  <div class="fo-etapes" style="margin-top:28px">
-    <div class="fo-etape"><h3 data-ar="أنشئ حسابك">Créez votre compte</h3><p data-ar="املأ الاستمارة أعلاه. يتحقق فريقنا من شركتك ويفعّل حسابك، غالبا خلال 24 ساعة.">Remplissez le formulaire ci-dessus. Notre équipe vérifie votre société et active votre accès, en général sous 24 heures.</p></div>
-    <div class="fo-etape"><h3 data-ar="انشر إعلاناتك">Publiez vos annonces</h3><p data-ar="من فضاء المورد: حتى 5 صور، عنوان، عبارة ترويجية، رابط نحو عرضك ومدة النشر.">Depuis votre espace fournisseur : jusqu'à 5 photos, un titre, une phrase d'accroche, le lien vers votre offre et la durée de publication.</p></div>
-    <div class="fo-etape"><h3 data-ar="الصيدليات تكتشفها">Les pharmacies les découvrent</h3><p data-ar="بعد التأكيد يظهر إعلانك في سوق الموردين داخل ZILI Pharma، وتتابع مشاهداته ونقراته.">Après validation, votre annonce apparaît dans la Marketplace fournisseurs de ZILI Pharma. Vous suivez ses vues et ses clics.</p></div>
-  </div>
-</div></section>
+<section id="fonctions" class="sec">
+<div class="wrap">
+<div class="sec-h sr">
+<h2 class="h2 serif" data-ar="كل ما يحتاجه المورد،&lt;br&gt;في فضاء واحد.">Tout ce qu'il faut à un fournisseur,<br>dans un seul espace.</h2>
+<p data-ar="من الإعلان إلى الطلبية والفاتورة: فضاء المورد مرتبط مباشرة بالصيدليات التي تستعمل ZILI Pharma.">De l'annonce à la commande et à la facture : votre espace est relié directement aux pharmacies qui utilisent ZILI Pharma.</p>
+</div>
+<div class="bento">
+<div class="card dark span2 sr">
+<div>
+<div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg></div>
+<h3 data-ar="طلبيات الصيدليات، مباشرة">Les commandes des pharmacies, en direct</h3>
+<p data-ar="اربط منتجاتك بإعلانك: تطلبها الصيدليات بنقرة. تؤكد الطلبية أو تعدّل الكميات أو ترفضها، وتُنشأ الفاتورة تلقائيا عند الإرسال للتسليم.">Rattachez vos produits à votre annonce : les pharmacies les commandent en un clic. Vous confirmez, ajustez les quantités livrables ou refusez, et la facture est créée automatiquement au passage en livraison.</p>
+</div>
+<div class="mini">
+<div><b data-ar="صيدلية النور · 24 علبة">Pharmacie Ennour · 24 boîtes</b><small data-ar="جديدة · في انتظار تأكيدك">Nouvelle · en attente de votre confirmation</small></div>
+<div><b data-ar="صيدلية الأطلس · 12 علبة">Pharmacie Atlas · 12 boîtes</b><small data-ar="في التسليم · الفاتورة منشأة">En livraison · facture créée</small></div>
+</div>
+</div>
+<div class="card sr">
+<div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg></div>
+<h3 data-ar="إعلانات بالصور">Des annonces en photos</h3>
+<p data-ar="حتى 5 صور، عنوان، عبارة ترويجية ورابط نحو موقعك أو كتالوجك. مدة 7 أو 15 أو 30 يوما.">Jusqu'à 5 photos, un titre, une phrase d'accroche et un lien vers votre site ou votre catalogue. En ligne 7, 15 ou 30 jours.</p>
+</div>
+<div class="card sr">
+<div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15v4M17 17h4"/></svg></div>
+<h3 data-ar="تحرير بالذكاء الاصطناعي">Rédaction par l'IA</h3>
+<p data-ar="صف منتجك في بضع كلمات: يقترح الذكاء الاصطناعي العنوان والنص. النسخة العربية تُترجم تلقائيا.">Décrivez votre produit en quelques mots : l'IA propose le titre et le texte. La version arabe est traduite automatiquement.</p>
+</div>
+<div class="card sr">
+<div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></div>
+<h3 data-ar="إحصائيات دقيقة">Des statistiques précises</h3>
+<p data-ar="مشاهدات ونقرات كل إعلان، مع تصفية حسب المدينة وحسب الصيدلية.">Vues et clics de chaque annonce, avec des filtres par ville et par pharmacie.</p>
+</div>
+<div class="card sr">
+<div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></div>
+<h3 data-ar="تقييمات الصيدليات">Les avis des pharmacies</h3>
+<p data-ar="نجوم وتعليقات على شركتكم، ويمكنكم الرد عليها لبناء الثقة.">Étoiles et commentaires sur votre société, auxquels vous répondez pour bâtir la confiance.</p>
+</div>
+<div class="card sr">
+<div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></div>
+<h3 data-ar="دليل الموردين">L'annuaire des fournisseurs</h3>
+<p data-ar="تجدك الصيدليات في دليل ZILI Pharma وتضيفك إلى مورديها بنقرة.">Les pharmacies vous trouvent dans l'annuaire ZILI Pharma et vous ajoutent à leurs fournisseurs en un clic.</p>
+</div>
+<div class="card span2 sr">
+<div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+<h3 data-ar="فضاء موثوق">Un espace de confiance</h3>
+<p data-ar="كل حساب وكل إعلان يؤكده فريقنا قبل النشر: لا يرى الصيادلة إلا عروضا جدية.">Chaque compte et chaque annonce sont validés par notre équipe avant publication : les pharmaciens ne voient que des offres sérieuses.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="etapes" class="day">
+<div class="wrap" style="text-align:center">
+<div class="eyebrow sr" data-ar="كيف يعمل">COMMENT ÇA MARCHE</div>
+<h2 class="h2 serif sr" style="margin-top:14px" data-ar="من التسجيل إلى أول طلبية">De l'inscription à la première commande</h2>
+<div class="tl">
+<div class="step sr"><div class="t">1</div><h3 data-ar="أنشئ حسابك">Créez votre compte</h3><p data-ar="دقيقتان في الاستمارة أسفله. مجاني وبدون التزام.">Deux minutes avec le formulaire ci-dessous. Gratuit et sans engagement.</p></div>
+<div class="step sr"><div class="t">24 h</div><h3 data-ar="نفعّل حسابك">Nous l'activons</h3><p data-ar="يتحقق فريقنا من شركتك ويفعّل وصولك، غالبا خلال 24 ساعة.">Notre équipe vérifie votre société et active votre accès, en général sous 24 heures.</p></div>
+<div class="step sr"><div class="t">3</div><h3 data-ar="انشر إعلاناتك">Publiez vos annonces</h3><p data-ar="صور، عنوان، منتجات قابلة للطلب ومدة النشر.">Photos, titre, produits commandables et durée de publication.</p></div>
+<div class="step sr"><div class="t">4</div><h3 data-ar="استقبل الطلبيات">Recevez les commandes</h3><p data-ar="تكتشفك الصيدليات، تطلب، وتتابع نتائجك من فضائك.">Les pharmacies vous découvrent, commandent, et vous suivez vos résultats depuis votre espace.</p></div>
+</div>
+</div>
+</section>
+
+<section id="inscription" class="pion">
+<div class="pion-in fo-pion">
+<div class="pion-l sr">
+<div class="pion-badge"><span class="pion-dot"></span><span data-ar="مجاني · بدون التزام">Gratuit · sans engagement</span></div>
+<h2 class="serif" data-ar="أنشئ فضاء المورد في دقيقتين.">Créez votre espace fournisseur en deux minutes.</h2>
+<p class="pion-lead" data-ar="يُفعَّل حسابك بعد تحقق سريع من فريق ZILI Pharma. بعدها تدخل إلى فضائك ببريدك وكلمة مرورك.">Votre compte est activé après une rapide vérification par l'équipe ZILI Pharma. Vous vous connectez ensuite à votre espace avec votre email et votre mot de passe.</p>
+<ul class="pion-list">
+<li><span class="pion-ok">✓</span><span data-ar="&lt;b&gt;أمام الصيادلة كل يوم&lt;/b&gt;تظهر إعلاناتك داخل البرنامج الذي يستعملونه لتدبير المخزون والطلبيات."><b>Devant les pharmaciens, chaque jour</b>Vos annonces s'affichent dans le logiciel qu'ils utilisent pour leur stock et leurs commandes.</span></li>
+<li><span class="pion-ok">✓</span><span data-ar="&lt;b&gt;طلبيات مباشرة&lt;/b&gt;الصيدليات تطلب منتجاتك من إعلانك، وأنت تؤكد وتسلّم."><b>Des commandes en direct</b>Les pharmacies commandent vos produits depuis votre annonce, vous confirmez et livrez.</span></li>
+<li><span class="pion-ok">✓</span><span data-ar="&lt;b&gt;نتائج قابلة للقياس&lt;/b&gt;مشاهدات ونقرات وتقييمات لكل إعلان."><b>Des résultats mesurés</b>Vues, clics et avis pour chacune de vos annonces.</span></li>
+<li><span class="pion-ok">✓</span><span data-ar="&lt;b&gt;مخاطب مخصص&lt;/b&gt;فريقنا يرافقك في نشر إعلانك الأول."><b>Un interlocuteur dédié</b>Notre équipe vous accompagne pour publier votre première annonce.</span></li>
+</ul>
+</div>
+<form class="pion-form sr" id="ps-fournisseur" novalidate>
+<h3 data-ar="إنشاء حساب المورد">Créer mon compte fournisseur</h3>
+<p class="pion-small" data-ar="مجاني. يُفعّل خلال 24 ساعة عمل.">Gratuit. Activé sous 24 h ouvrées.</p>
+<label class="pion-f"><span data-ar="اسم الشركة">Nom de la société</span><input id="f-societe" name="raisonSociale" required maxlength="160" autocomplete="organization" placeholder="Laboratoires ... / Société ..."></label>
+<div class="pion-row">
+<label class="pion-f"><span data-ar="اسمك">Votre nom</span><input id="f-contact" name="contactNom" maxlength="120" autocomplete="name"></label>
+<label class="pion-f"><span data-ar="المدينة">Ville</span><input id="f-ville" name="ville" maxlength="80" list="f-villes" autocomplete="address-level2"></label>
+</div>
+<datalist id="f-villes"><option value="Casablanca"></option><option value="Rabat"></option><option value="Marrakech"></option><option value="Fès"></option><option value="Tanger"></option><option value="Agadir"></option><option value="Oujda"></option><option value="Meknès"></option><option value="Kénitra"></option><option value="Tétouan"></option><option value="Salé"></option><option value="El Jadida"></option><option value="Béni Mellal"></option><option value="Nador"></option></datalist>
+<div class="pion-row">
+<label class="pion-f"><span data-ar="البريد الإلكتروني (للدخول)">Email (identifiant)</span><input id="f-email" name="email" type="email" required maxlength="200" autocomplete="email"></label>
+<label class="pion-f"><span data-ar="الهاتف">Téléphone</span><input id="f-tel" name="telephone" type="tel" required maxlength="40" autocomplete="tel" placeholder="05 22 12 34 56"></label>
+</div>
+<label class="pion-f"><span data-ar="الموقع الإلكتروني (اختياري)">Site web (facultatif)</span><input id="f-site" name="siteWeb" maxlength="300" autocomplete="url" placeholder="www.votre-societe.ma"></label>
+<div class="pion-row">
+<label class="pion-f"><span data-ar="كلمة المرور (10 أحرف على الأقل)">Mot de passe (10 caractères min.)</span><input id="f-mdp" name="motDePasse" type="password" required minlength="10" maxlength="100" autocomplete="new-password"></label>
+<label class="pion-f"><span data-ar="تأكيد كلمة المرور">Confirmer le mot de passe</span><input id="f-mdp2" type="password" required minlength="10" maxlength="100" autocomplete="new-password"></label>
+</div>
+<div class="ps-hp" aria-hidden="true" style="position:absolute;left:-9999px"><label>Fax<input name="fax" tabindex="-1" autocomplete="off"></label></div>
+<label class="fo-cgu"><input type="checkbox" id="f-cgu" required> <span data-ar="أوافق على أن يتصل بي فريق ZILI Pharma بخصوص حساب المورد.">J'accepte d'être contacté par l'équipe ZILI Pharma au sujet de mon compte fournisseur.</span></label>
+<button type="submit" class="btn btn-p pion-btn" data-ar="← أنشئ حساب المورد">Créer mon compte fournisseur →</button>
+<div class="ps-msg" role="status" aria-live="polite"></div>
+<p class="pion-legal" data-ar="لديك حساب؟ &lt;a href=&quot;https://app.mapharmastock.com/login?espace=fournisseur&quot;&gt;الدخول إلى فضاء المورد&lt;/a&gt;">Déjà un compte ? <a href="https://app.mapharmastock.com/login?espace=fournisseur">Se connecter à l'espace fournisseur</a></p>
+</form>
+</div>
+</section>
+
+<section id="faq" class="faq">
+<div class="in">
+<h2 class="h2 serif sr" style="text-align:center;margin-bottom:30px" data-ar="أسئلة الموردين">Questions des fournisseurs</h2>
+<details open><summary><span data-ar="هل حساب المورد مجاني؟" style="color:inherit;font-size:inherit;transform:none">Le compte fournisseur est-il gratuit ?</span><span>+</span></summary><p data-ar="نعم. إنشاء الحساب ونشر الإعلانات مجانيان وبدون التزام.">Oui. La création du compte et la publication des annonces sont gratuites et sans engagement.</p></details>
+<details><summary><span data-ar="من يمكنه التسجيل؟" style="color:inherit;font-size:inherit;transform:none">Qui peut s'inscrire ?</span><span>+</span></summary><p data-ar="تجار الجملة الموزعون، المختبرات، وموردو شبه الصيدلة بالمغرب. يتحقق فريقنا من كل شركة قبل تفعيل الحساب.">Les grossistes-répartiteurs, les laboratoires et les fournisseurs de parapharmacie au Maroc. Notre équipe vérifie chaque société avant d'activer le compte.</p></details>
+<details><summary><span data-ar="كيف تطلب الصيدليات منتجاتي؟" style="color:inherit;font-size:inherit;transform:none">Comment les pharmacies commandent-elles mes produits ?</span><span>+</span></summary><p data-ar="تربط منتجاتك بإعلانك، فتطلبها الصيدليات مباشرة من ZILI Pharma. تتوصل بالطلبية في فضائك، تؤكدها أو تعدل الكميات، وتُنشأ الفاتورة عند الإرسال للتسليم.">Vous rattachez vos produits à votre annonce, et les pharmacies les commandent directement depuis ZILI Pharma. Vous recevez la commande dans votre espace, la confirmez ou ajustez les quantités, et la facture est créée au passage en livraison.</p></details>
+<details><summary><span data-ar="هل يمكن النشر بالعربية؟" style="color:inherit;font-size:inherit;transform:none">Puis-je publier en arabe ?</span><span>+</span></summary><p data-ar="نعم. تكتب النسخة العربية بنفسك، أو تُترجم تلقائيا عند تأكيد الإعلان.">Oui. Vous écrivez vous-même la version arabe, ou elle est traduite automatiquement à la validation de l'annonce.</p></details>
+<details><summary><span data-ar="كم من الوقت يبقى إعلاني منشورا؟" style="color:inherit;font-size:inherit;transform:none">Combien de temps reste mon annonce en ligne ?</span><span>+</span></summary><p data-ar="7 أو 15 أو 30 يوما حسب اختيارك. يختفي الإعلان تلقائيا عند انتهائها، ويمكنك إعادة نشره.">7, 15 ou 30 jours, au choix. L'annonce disparaît toute seule à la fin, et vous pouvez la republier.</p></details>
+</div>
+</section>
+
+<section class="cta" style="padding:0 32px 110px">
+<div class="final sr fo-final">
+<h2 class="serif" data-ar="جاهز لتقديم عروضك للصيدليات؟">Prêt à présenter vos offres aux pharmacies ?</h2>
+<p data-ar="أنشئ فضاء المورد مجانا في دقيقتين، وانشر إعلانك الأول بمجرد تفعيل حسابك.">Créez gratuitement votre espace fournisseur en deux minutes, et publiez votre première annonce dès l'activation de votre compte.</p>
+<div class="ctas" style="justify-content:center">
+<a class="btn" href="#inscription" style="background:#fff;color:#1B1740" data-ar="أنشئ فضاء المورد">Créer mon espace fournisseur</a>
+<a class="btn btn-o" href="/contact.html" data-ar="اتصل بنا">Nous contacter</a>
+</div>
+<p style="margin:22px 0 0;font-size:14px;opacity:.85"><a href="/" style="color:inherit;text-decoration:underline;text-underline-offset:3px" data-ar="هل أنت صيدلي؟ اكتشف ZILI Pharma ←">Vous êtes pharmacien ? Découvrez ZILI Pharma →</a></p>
+</div>
+</section>
 <script>
 (function(){
   var f=document.getElementById('ps-fournisseur'); if(!f) return;
@@ -523,136 +586,26 @@ nav{position:sticky;top:0;z-index:200;background:#0c1a2e;box-shadow:0 2px 20px r
   });
 })();
 </script>
-</main><div class="cta-final">
-  <h2 data-ar="هل أنت صيدلي؟">Vous êtes pharmacien ?</h2>
-  <p data-ar="ZILI Pharma يدبّر مخزونك ومبيعاتك وتواريخ الصلاحية وطلبياتك. 3 أشهر من التجربة المجانية.">ZILI Pharma gère votre stock, vos ventes, vos péremptions et vos commandes. 3 mois d’essai gratuit.</p>
-  <div class="cta-btns">
-    <a href="/inscription/" class="btn-white" data-ar="← أنشئ حساب صيدليتي">Créer le compte de ma pharmacie →</a>
-    <a href="/" class="btn-out-white" data-ar="اكتشف ZILI Pharma">Découvrir ZILI Pharma</a>
-  </div>
-</div>
+</main>
 
-<!-- FOOTER -->
-<footer class="footer">
-  <div class="footer-top">
-    <div>
-      <div style="display:flex;align-items:center;gap:8px;margin-bottom:.6rem">
-        <img src="/assets/zili-pharma-logo-nuit.svg" alt="ZILI Pharma" width="156" height="60" style="display:block">
-      </div>
-      <p class="footer-desc">Logiciel de gestion de pharmacie tout-en-un, conçu pour les pharmaciens marocains. Stock, ordonnances, IA et anti-péremption.</p>
-      <div class="footer-contacts">
-        <a href="tel:+33638557513"><svg class="ps-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg> +33 6 38 55 75 13</a>
-        <a href="mailto:dzconsultingcontact@gmail.com"><svg class="ps-i" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg> dzconsultingcontact@gmail.com</a>
-        <a href="#"><svg class="ps-i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg> Casablanca, Maroc — DZ Consulting</a>
-      </div>
-    </div>
-    <div class="f-col">
-      <h4>Navigation</h4>
-      <ul>
-        <li><a href="/#apropos">À propos</a></li>
-        <li><a href="/#services">Nos services</a></li>
-        <li><a href="/#comment">Comment ça marche</a></li>
-        <li><a href="/#tarifs">Tarifs</a></li>
-        <li><a href="/#pharmacie-de-garde">Pharmacie de garde</a></li><li><a href="/pharmacie-de-garde/">Gardes par ville</a></li><li><a href="/blog/">Actualités</a></li>
-      <li><a href="/#faq">FAQ</a></li>
-      </ul>
-    </div>
-    <div class="f-col">
-      <h4>Nos Services</h4>
-      <ul>
-        <li><a href="#">Gestion du Stock</a></li>
-        <li><a href="#">Anti-Péremption</a></li>
-        <li><a href="#">Ordonnances OCR</a></li>
-        <li><a href="#">Assistant IA</a></li>
-        <li><a href="#">Ventes &amp; Stats</a></li>
-        <li><a href="#">Multi-Pharmacies</a></li>
-      </ul>
-    </div>
-    <div class="f-col">
-      <h4>Liens Utiles</h4>
-      <ul>
-        <li><a href="/demande-essai.html">Demander un essai</a></li>
-        <li><a href="/blog/">Actualités &amp; conseils</a></li>
-        <li><a href="/contact.html">Contact</a></li>
-        <li><a href="https://app.mapharmastock.com/login">Se connecter</a></li>
-        <li><a href="/fournisseurs/" data-ar="فضاء الموردين">Espace fournisseurs</a></li>
-        <li><a href="#">Mentions légales</a></li>
-        <li><a href="/confidentialite.html">Confidentialité</a></li>
-        <li><a href="#">CGU</a></li>
-      </ul>
-    </div>
-  </div>
-  <div class="footer-bot">
-    <p>2026 © ZILI Pharma — DZ Consulting. Tous droits réservés.</p>
-    <div class="footer-bot-links">
-      <a href="#">Mentions légales</a>
-      <a href="/confidentialite.html">Confidentialité</a>
-      <a href="#">CGU</a>
-    </div>
-  </div>
+<footer>
+<div class="wrap">
+<div><img src="/assets/zili-pharma-logo-nuit.svg" alt="ZILI Pharma" width="156" height="60" style="display:block"><p style="margin:10px 0 0;font-size:14px;max-width:320px;line-height:1.6" data-ar="برنامج تدبير الصيدليات المصمم في المغرب.">Le logiciel de gestion de pharmacie conçu au Maroc.</p></div>
+<nav aria-label="Pied de page">
+<div><b data-ar="المنتج">Produit</b><a href="/offres.html" data-ar="العروض والأثمنة">Offres &amp; tarifs</a><a href="/demande-essai.html" data-ar="عرض توضيحي">Démonstration</a><a href="/installer-application.html" data-ar="تثبيت التطبيق">Installer l'application</a><a href="https://app.mapharmastock.com/login" data-ar="تسجيل الدخول">Se connecter</a></div>
+<div><b data-ar="موارد">Ressources</b><a href="/blog/" data-ar="المستجدات">Actualités</a><a href="/guides/" data-ar="الأدلة">Guides</a><a href="/conseils-gestion-stock-pharmacie-maroc.html" data-ar="نصائح تدبير المخزون">Conseils gestion de stock</a><a href="/pharmacie-de-garde/" data-ar="صيدليات الحراسة">Pharmacies de garde</a></div>
+<div><b data-ar="الشركة">Société</b><a href="/qui-sommes-nous.html" data-ar="من نحن">Qui sommes-nous</a><a href="/contact.html" data-ar="اتصل بنا">Contact</a><a href="/fournisseurs/" data-ar="هل أنت مورّد؟">Vous êtes fournisseur ?</a></div>
+<div><b data-ar="روابط مفيدة">Liens utiles</b><a href="/demande-essai.html" data-ar="طلب تجربة">Demander un essai</a><a href="/blog/" data-ar="مستجدات ونصائح">Actualités &amp; conseils</a><a href="/contact.html" data-ar="اتصل بنا">Contact</a><a href="https://app.mapharmastock.com/login" data-ar="تسجيل الدخول">Se connecter</a><a href="#" data-ar="الإشعارات القانونية">Mentions légales</a><a href="/confidentialite.html" data-ar="الخصوصية">Confidentialité</a><a href="#" data-ar="الشروط العامة">CGU</a></div>
+</nav>
+</div>
+<p style="max-width:1240px;margin:36px auto 0;font-size:13px;border-top:1px solid rgba(255,255,255,.1);padding-top:20px">© 2026 ZILI Pharma</p>
 </footer>
 
-
 <script>
-// MEGA MENU — hover ouvre le dropdown, clic navigue vers la page
-document.querySelectorAll('.nav-menu>li').forEach(li=>{
-  const dd=li.querySelector('.dropdown');
-  if(!dd)return;
-  let t;
-  li.addEventListener('mouseenter',()=>{
-    clearTimeout(t);
-    document.querySelectorAll('.nav-menu>li').forEach(x=>x.classList.remove('open'));
-    li.classList.add('open');
-  });
-  li.addEventListener('mouseleave',()=>{t=setTimeout(()=>li.classList.remove('open'),150);});
-  dd.addEventListener('mouseenter',()=>clearTimeout(t));
-  dd.addEventListener('mouseleave',()=>{t=setTimeout(()=>li.classList.remove('open'),150);});
-  // La flèche seule toggle sans naviguer
-  const arrow=li.querySelector(':scope>a .arrow');
-  if(arrow){
-    arrow.addEventListener('click',e=>{
-      e.preventDefault();
-      e.stopPropagation();
-      const isOpen=li.classList.contains('open');
-      document.querySelectorAll('.nav-menu>li').forEach(x=>x.classList.remove('open'));
-      if(!isOpen)li.classList.add('open');
-    });
-  }
-});
-document.addEventListener('click',e=>{
-  if(!e.target.closest('.nav-menu'))
-    document.querySelectorAll('.nav-menu>li').forEach(x=>x.classList.remove('open'));
-});
-
-// HAMBURGER mobile
-function toggleMobile(){
-  const m=document.getElementById('mobileMenu');
-  const h=document.getElementById('hamburger');
-  m.classList.toggle('open');
-  h.classList.toggle('active');
-  const spans=h.querySelectorAll('span');
-  if(h.classList.contains('active')){
-    spans[0].style.transform='rotate(45deg) translate(5px,5px)';
-    spans[1].style.opacity='0';
-    spans[2].style.transform='rotate(-45deg) translate(5px,-5px)';
-  } else {
-    spans.forEach(s=>{s.style.transform='';s.style.opacity='';});
-  }
-}
-
-// FAQ accordion
-function toggleFaq(el){
-  const item=el.parentElement;
-  const isOpen=item.classList.contains('open');
-  document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
-  if(!isOpen)item.classList.add('open');
-}
-
-// Scroll reveal
-const obs=new IntersectionObserver((e)=>{e.forEach(el=>{if(el.isIntersecting)el.target.classList.add('visible');});},{threshold:0.1});
-document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+(function(){var els=document.querySelectorAll('.sr');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+els.forEach(function(e){io.observe(e)});})();
 </script>
-<script src="/assets/ps-site.js?v=18" defer=""></script>
-
-
-</body></html>
+<script src="/assets/ps-site.js?v=18" defer></script>
+</body>
+</html>
