@@ -512,6 +512,7 @@ footer a{color:#A9BCC9;text-decoration:none}footer a:hover{color:#fff}
 <label class="pion-f"><span data-ar="اسمك">Votre nom</span><input id="f-contact" name="contactNom" maxlength="120" autocomplete="name"></label>
 <label class="pion-f"><span data-ar="المدينة">Ville</span><input id="f-ville" name="ville" maxlength="80" list="f-villes" autocomplete="address-level2"></label>
 </div>
+<label class="pion-f"><span data-ar="العنوان الكامل للشركة">Adresse exacte de la société</span><input id="f-adresse" name="adresse" required maxlength="250" autocomplete="street-address" placeholder="N°, rue, quartier"></label>
 <datalist id="f-villes"><option value="Casablanca"></option><option value="Rabat"></option><option value="Marrakech"></option><option value="Fès"></option><option value="Tanger"></option><option value="Agadir"></option><option value="Oujda"></option><option value="Meknès"></option><option value="Kénitra"></option><option value="Tétouan"></option><option value="Salé"></option><option value="El Jadida"></option><option value="Béni Mellal"></option><option value="Nador"></option></datalist>
 <div class="pion-row">
 <label class="pion-f"><span data-ar="البريد الإلكتروني (للدخول)">Email (identifiant)</span><input id="f-email" name="email" type="email" required maxlength="200" autocomplete="email"></label>
@@ -566,6 +567,7 @@ footer a{color:#A9BCC9;text-decoration:none}footer a:hover{color:#fff}
     delete d.fax;
     if(!d.raisonSociale||d.raisonSociale.length<2) return err(ar?'المرجو إدخال اسم الشركة.':'Indiquez le nom de votre société.');
     if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email||'')) return err(ar?'البريد الإلكتروني غير صحيح.':'Indiquez une adresse email valide.');
+    if((d.adresse||'').length<5) return err(ar?'المرجو إدخال العنوان الكامل للشركة.':'Indiquez l’adresse exacte de votre société.');
     if((d.telephone||'').replace(/\D/g,'').length<8) return err(ar?'المرجو إدخال رقم الهاتف.':'Indiquez un numéro de téléphone.');
     var mdp=document.getElementById('f-mdp').value;
     if(mdp.length<10) return err(ar?'كلمة المرور يجب أن تتكون من 10 أحرف على الأقل.':'Le mot de passe doit contenir au moins 10 caractères.');
