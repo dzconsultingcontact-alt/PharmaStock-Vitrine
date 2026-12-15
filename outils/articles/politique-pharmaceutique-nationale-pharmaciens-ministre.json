@@ -1,0 +1,172 @@
+{
+  "slug": "politique-pharmaceutique-nationale-pharmaciens-ministre",
+  "date": "2026-12-14",
+  "categorie": "Réglementation",
+  "categorie_ar": "التنظيم",
+  "titre": "Politique pharmaceutique nationale : ce que demandent les pharmaciens",
+  "titre_ar": "السياسة الدوائية الوطنية: ما يطالب به الصيادلة",
+  "description": "Du 9 au 11 décembre 2026, le ministre de la Santé a reçu industrie, syndicats et Ordre des pharmaciens. Sujets, demandes et suites pour l'officine.",
+  "description_ar": "من 9 إلى 11 دجنبر 2026، استقبل وزير الصحة الصناعة والنقابات وهيئة الصيادلة. المواضيع والمطالب وما ينتظر الصيدلية.",
+  "chapo": "En trois jours, du 9 au 11 décembre 2026, le ministre de la Santé et de la Protection sociale, Youns Bjijou, a reçu l'industrie et la distribution, trois syndicats de pharmaciens puis l'instance ordinale. Il propose d'élaborer une nouvelle politique pharmaceutique nationale. Ce qui a été dit, et ce que cela peut changer pour l'officine.",
+  "chapo_ar": "في ثلاثة أيام، من 9 إلى 11 دجنبر 2026، استقبل وزير الصحة والحماية الاجتماعية، يونس بجيجو، ممثلي الصناعة والتوزيع، ثم ثلاث نقابات للصيادلة، ثم الهيئة. ويقترح إعداد سياسة دوائية وطنية جديدة. ما الذي قيل، وما الذي قد يتغير بالنسبة للصيدلية.",
+  "mots_cles": "politique pharmaceutique nationale maroc, ministre santé pharmaciens, syndicats pharmaciens maroc, droit de substitution maroc, ordonnance électronique maroc, rupture médicaments officine",
+  "blocs": [
+    {
+      "t": "p",
+      "fr": "La semaine dernière a été chargée pour la profession. Le ministère de la Santé a ouvert une série de rencontres avec les acteurs du médicament, avec un objectif annoncé : construire une <strong>nouvelle politique pharmaceutique nationale</strong>, en concertation avec les professionnels. Voici le déroulé, d'après la presse.",
+      "ar": "كان الأسبوع الماضي حافلا بالنسبة للمهنة. فقد فتحت وزارة الصحة سلسلة لقاءات مع الفاعلين في قطاع الدواء، بهدف معلن: بناء <strong>سياسة دوائية وطنية جديدة</strong> بالتشاور مع المهنيين. إليكم مجريات هذه اللقاءات حسب الصحافة."
+    },
+    {
+      "t": "h2",
+      "fr": "9 décembre : l'industrie et la distribution",
+      "ar": "9 دجنبر: الصناعة والتوزيع"
+    },
+    {
+      "t": "p",
+      "fr": "Le 9 décembre à Rabat, en présence du directeur général de l'AMMPS, le ministre a reçu les organisations de l'industrie pharmaceutique et de la distribution, dont l'Association marocaine du médicament générique et le Rassemblement professionnel de la distribution pharmaceutique. Au menu, selon Hespress FR : production nationale, disponibilité des médicaments essentiels, procédure d'autorisation de mise sur le marché (numérisation, délais), régulation des prix et accès aux traitements dans le cadre de l'AMO, notamment pour les médicaments à fort impact financier. C'est là que le ministre a proposé une nouvelle politique pharmaceutique nationale, présentée comme un cadre de référence commun aux acteurs du secteur.",
+      "ar": "في 9 دجنبر بالرباط، وبحضور المدير العام للوكالة المغربية للأدوية والمنتجات الصحية، استقبل الوزير هيئات الصناعة الدوائية والتوزيع، ومنها الجمعية المغربية للأدوية الجنيسة والتجمع المهني لتوزيع الأدوية. وتناول اللقاء، حسب هسبريس، الإنتاج الوطني، وتوفر الأدوية الأساسية، ومسطرة الإذن بالعرض في السوق (الرقمنة والآجال)، وضبط الأسعار، والولوج إلى العلاج في إطار التأمين الإجباري عن المرض، خاصة بالنسبة للأدوية ذات الكلفة المرتفعة. وخلاله اقترح الوزير سياسة دوائية وطنية جديدة كإطار مرجعي مشترك بين الفاعلين."
+    },
+    {
+      "t": "h2",
+      "fr": "10 décembre : trois syndicats de pharmaciens d'officine",
+      "ar": "10 دجنبر: ثلاث نقابات لصيادلة الصيدليات"
+    },
+    {
+      "t": "p",
+      "fr": "Le lendemain, le ministre a reçu la Fédération nationale des syndicats des pharmaciens du Maroc (FNSPM), l'Union nationale des pharmaciens du Maroc (UNPM) et le Syndicat national des pharmaciens du Maroc (SNPM). D'après leur communiqué commun rapporté par Médias24 et SNRTnews, les sujets abordés étaient :",
+      "ar": "في اليوم الموالي، استقبل الوزير الفيدرالية الوطنية لنقابات صيادلة المغرب، والاتحاد الوطني لصيادلة المغرب، والنقابة الوطنية لصيادلة المغرب. وحسب بلاغهم المشترك الذي أوردته ميديا24 وSNRTnews، تناول اللقاء المواضيع التالية:"
+    },
+    {
+      "t": "ul",
+      "items": [
+        {
+          "fr": "<strong>la disponibilité des médicaments</strong> et le rôle du pharmacien d'officine dans le système de santé ;",
+          "ar": "<strong>توفر الأدوية</strong> ودور صيدلي الصيدلية في المنظومة الصحية؛"
+        },
+        {
+          "fr": "<strong>la politique du générique</strong>, avec la mise à jour du guide des médicaments génériques ;",
+          "ar": "<strong>سياسة الأدوية الجنيسة</strong>، مع تحيين دليل الأدوية الجنيسة؛"
+        },
+        {
+          "fr": "<strong>les médicaments coûteux</strong>, le non-respect du circuit légal de distribution et la multiplication des intermédiaires ;",
+          "ar": "<strong>الأدوية باهظة الثمن</strong>، وعدم احترام المسار القانوني للتوزيع وتكاثر الوسطاء؛"
+        },
+        {
+          "fr": "<strong>les pharmacies menacées</strong> lors des opérations de réaménagement urbain ;",
+          "ar": "<strong>الصيدليات المهددة</strong> خلال عمليات إعادة التهيئة الحضرية؛"
+        },
+        {
+          "fr": "le cadre réglementaire des <strong>compléments alimentaires</strong> et la souveraineté pharmaceutique.",
+          "ar": "الإطار التنظيمي <strong>للمكملات الغذائية</strong> والسيادة الدوائية."
+        }
+      ]
+    },
+    {
+      "t": "p",
+      "fr": "Selon Médias24, le ministre a demandé que les enquêtes nécessaires soient menées et que le traitement des dossiers en cours soit accéléré. SNRTnews indique que d'autres rencontres sont prévues avec les représentants des autres syndicats, et que le projet de décret relatif au conseil de l'Ordre est en cours de préparation. Aucun calendrier n'a été communiqué.",
+      "ar": "وحسب ميديا24، طالب الوزير بإجراء الأبحاث اللازمة وتسريع معالجة الملفات العالقة. وأفادت SNRTnews بأن لقاءات لاحقة ستُعقد مع ممثلي النقابات الأخرى، وبأن مشروع المرسوم المتعلق بمجلس الهيئة في طور الإعداد. ولم يُعلن عن أي جدول زمني."
+    },
+    {
+      "t": "cta"
+    },
+    {
+      "t": "h2",
+      "fr": "11 décembre : l'Ordre, les ruptures et l'ordonnance électronique",
+      "ar": "11 دجنبر: الهيئة والانقطاعات والوصفة الإلكترونية"
+    },
+    {
+      "t": "p",
+      "fr": "Le 11 décembre, le ministre a reçu des représentants de l'instance ordinale. D'après Pharmacie.ma, les échanges ont porté sur les tensions d'approvisionnement et les ruptures, la coordination entre acteurs, la digitalisation, en particulier <strong>l'ordonnance électronique</strong>, l'évolution du cadre réglementaire et l'élargissement des missions du pharmacien. Un cadre de travail commun doit être mis en place pour formuler des recommandations.",
+      "ar": "في 11 دجنبر، استقبل الوزير ممثلين عن الهيئة. وحسب موقع Pharmacie.ma، تمحورت النقاشات حول توترات التموين والانقطاعات، والتنسيق بين الفاعلين، والرقمنة، خاصة <strong>الوصفة الإلكترونية</strong>، وتطور الإطار التنظيمي وتوسيع مهام الصيدلي. ومن المنتظر إحداث إطار عمل مشترك لصياغة توصيات."
+    },
+    {
+      "t": "p",
+      "fr": "Quelques jours plus tôt, le 7 décembre, le président du Conseil national de l'Ordre des pharmaciens déclarait à Hespress que l'approvisionnement s'est amélioré mais que des ruptures persistent, en partie pour des raisons internationales, et demandait d'accélérer l'adoption du <strong>droit de substitution</strong>, qui éviterait au patient de chercher son médicament de pharmacie en pharmacie. À ce jour, ce droit n'est pas en vigueur au Maroc : il reste une revendication.",
+      "ar": "قبل ذلك بأيام، في 7 دجنبر، صرح رئيس المجلس الوطني لهيئة الصيادلة لهسبريس بأن التموين تحسن لكن الانقطاعات مستمرة، لأسباب دولية في جزء منها، وطالب بتسريع اعتماد <strong>حق الاستبدال</strong> الذي يجنب المريض البحث عن دوائه من صيدلية إلى أخرى. وإلى اليوم، لا يزال هذا الحق غير معمول به في المغرب: إنه مطلب فقط."
+    },
+    {
+      "t": "h2",
+      "fr": "Ce que cela peut changer pour l'officine",
+      "ar": "ما الذي قد يتغير بالنسبة للصيدلية"
+    },
+    {
+      "t": "p",
+      "fr": "Rien ne change encore au comptoir : il s'agit d'orientations et de consultations, pas de nouveaux textes. Mais plusieurs chantiers concernent directement votre quotidien, et il est utile de s'y préparer :",
+      "ar": "لا شيء تغير بعد عند الشباك: يتعلق الأمر بتوجهات ومشاورات، وليس بنصوص جديدة. لكن عدة أوراش تهم مباشرة عملكم اليومي، ومن المفيد الاستعداد لها:"
+    },
+    {
+      "t": "ul",
+      "items": [
+        {
+          "fr": "<strong>Documentez vos ruptures</strong> : produit, date, fournisseur, réponse obtenue. Si votre syndicat ou votre conseil régional vous demande des cas concrets pour la concertation, des faits datés pèsent plus qu'une impression.",
+          "ar": "<strong>وثقوا انقطاعاتكم</strong>: المنتج، التاريخ، المورد، الجواب المحصل عليه. إذا طلبت منكم نقابتكم أو مجلسكم الجهوي حالات ملموسة للتشاور، فالوقائع المؤرخة أقوى من الانطباع."
+        },
+        {
+          "fr": "<strong>Connaissez vos génériques</strong> : la mise à jour du guide des génériques et le débat sur la substitution rendent utile une fiche claire des équivalents que vous avez en stock.",
+          "ar": "<strong>اعرفوا أدويتكم الجنيسة</strong>: تحيين دليل الأدوية الجنيسة والنقاش حول الاستبدال يجعلان من المفيد إعداد لائحة واضحة بالبدائل المتوفرة في مخزونكم."
+        },
+        {
+          "fr": "<strong>Préparez le numérique</strong> : si l'ordonnance électronique se concrétise, une officine déjà informatisée (ventes, ordonnances, stock) s'adaptera plus facilement.",
+          "ar": "<strong>استعدوا للرقمنة</strong>: إذا تجسدت الوصفة الإلكترونية، ستتأقلم الصيدلية المعلوماتية أصلا (المبيعات، الوصفات، المخزون) بسهولة أكبر."
+        },
+        {
+          "fr": "<strong>Suivez les communiqués officiels</strong> du ministère, de l'AMMPS, de l'Ordre et de votre syndicat : seuls les textes publiés font foi.",
+          "ar": "<strong>تابعوا البلاغات الرسمية</strong> للوزارة والوكالة والهيئة ونقابتكم: النصوص المنشورة وحدها هي المرجع."
+        }
+      ]
+    },
+    {
+      "t": "h2",
+      "fr": "Avec ZILI Pharma",
+      "ar": "مع ZILI Pharma"
+    },
+    {
+      "t": "p",
+      "fr": "Les commandes suggérées et la réception par scan gardent l'historique de ce qui a été commandé et de ce qui a été réellement livré, utile pour documenter une rupture. Le suivi du stock et des lots montre en un coup d'œil les produits disponibles, le suivi des ordonnances et les rappels patients aident à anticiper les renouvellements, et le tableau de bord donne une vue d'ensemble du stock et des ventes. Voir aussi <a href=\"/guides/eviter-ruptures-stock-pharmacie/\">éviter les ruptures de stock</a>.",
+      "ar": "تحتفظ الطلبيات المقترحة والاستلام بالمسح الضوئي بسجل ما تم طلبه وما تم تسليمه فعلا، وهو أمر مفيد لتوثيق الانقطاع. ويُظهر تتبع المخزون والحصص المنتجات المتوفرة بنظرة واحدة، ويساعد تتبع الوصفات وتذكيرات المرضى على استباق التجديدات، وتقدم لوحة القيادة نظرة شاملة على المخزون والمبيعات."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Youns Bjijou appelle à une nouvelle politique pharmaceutique nationale",
+      "media": "Hespress FR",
+      "date": "2026-12-09",
+      "url": "https://fr.hespress.com/499822-youns-bjijou-appelle-a-une-nouvelle-politique-pharmaceutique-nationale.html"
+    },
+    {
+      "titre": "Les dysfonctionnements du secteur pharmaceutique au cœur des discussions avec le ministre de la Santé",
+      "media": "Médias24",
+      "date": "2026-12-11",
+      "url": "https://medias24.com/2026/12/11/les-dysfonctionnements-du-secteur-pharmaceutique-au-coeur-des-discussions-avec-le-ministre-de-la-sante-1801680"
+    },
+    {
+      "titre": "صيادلة يضعون مطالب المهنة وإكراهات القطاع على طاولة وزير الصحة",
+      "media": "SNRTnews",
+      "date": "2026-12-11",
+      "url": "https://snrtnews.com/article/163995"
+    },
+    {
+      "titre": "Maroc : vers une nouvelle politique pharmaceutique nationale concertée",
+      "media": "Pharmacie.ma",
+      "date": "2026-12-12",
+      "url": "https://pharmacie.ma/article/8494/maroc___vers_une_nouvelle_politique_pharmaceutique_nationale_concertee"
+    },
+    {
+      "titre": "رغم تحسن التموين .. انقطاع الأدوية يعيد \"مطلب الاستبدال\" إلى الواجهة",
+      "media": "Hespress",
+      "date": "2026-12-07",
+      "url": "https://www.hespress.com/1851593-1851593.html"
+    }
+  ],
+  "liens": [
+    [
+      "/guides/eviter-ruptures-stock-pharmacie/",
+      "Ruptures de stock en officine : comment les éviter"
+    ],
+    [
+      "/blog/tableau-de-bord-pharmacien-indicateurs/",
+      "Tableau de bord du pharmacien : les 8 indicateurs à suivre"
+    ]
+  ],
+  "rang": 0
+}
