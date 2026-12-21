@@ -1,0 +1,166 @@
+{
+  "slug": "vaccin-grippe-stocks-limites-pharmacie",
+  "date": "2026-12-21",
+  "categorie": "Santé saisonnière",
+  "categorie_ar": "الصحة الموسمية",
+  "titre": "Vaccin grippe en pharmacie : stocks limités, comment s'organiser",
+  "titre_ar": "لقاح الأنفلونزا في الصيدليات: مخزون محدود، كيف تنظمون أنفسكم",
+  "description": "Vaccin antigrippal difficile à trouver dans certaines pharmacies au Maroc : les chiffres annoncés, la note de l'AMMPS et les bons gestes à l'officine.",
+  "description_ar": "لقاح الأنفلونزا صعب المنال في بعض الصيدليات بالمغرب: الأرقام المعلنة، مذكرة الوكالة، والممارسات الجيدة داخل الصيدلية.",
+  "chapo": "Mi-décembre, des patients signalent qu'ils ne trouvent pas le vaccin contre la grippe saisonnière dans certaines pharmacies. Ce que disent les chiffres annoncés pour la saison 2026-2027, ce que l'AMMPS a demandé à la filière, et comment gérer au mieux des doses limitées au comptoir.",
+  "chapo_ar": "في منتصف دجنبر، أفاد مرضى بأنهم لا يجدون لقاح الأنفلونزا الموسمية في بعض الصيدليات. ما تقوله الأرقام المعلنة لموسم 2026-2027، وما طلبته الوكالة من القطاع، وكيف تدبرون جرعات محدودة عند الشباك.",
+  "mots_cles": "vaccin grippe pharmacie maroc, vaxigrip maroc 2026, rupture vaccin grippe, vaccin antigrippal prix maroc, grippe saisonnière officine, AMMPS hiver",
+  "blocs": [
+    {
+      "t": "p",
+      "fr": "Le vaccin antigrippal est arrivé en pharmacie en novembre, mais plusieurs patients disent avoir du mal à s'en procurer. Pour l'officine, la question est concrète : que répondre, à qui réserver les doses quand elles arrivent, et comment éviter de perdre des patients d'une pharmacie à l'autre.",
+      "ar": "وصل لقاح الأنفلونزا إلى الصيدليات في نونبر، لكن عددا من المرضى يقولون إنهم يجدون صعوبة في الحصول عليه. بالنسبة للصيدلية، السؤال عملي: بماذا نجيب، ولمن نحتفظ بالجرعات عند وصولها، وكيف نتجنب أن يتنقل المرضى من صيدلية إلى أخرى."
+    },
+    {
+      "t": "h2",
+      "fr": "Ce qui est signalé",
+      "ar": "ما تم الإبلاغ عنه"
+    },
+    {
+      "t": "p",
+      "fr": "Le 15 décembre 2026, Alyaoum24 rapporte que des citoyens se plaignent de difficultés à trouver le vaccin contre la grippe saisonnière dans certaines pharmacies. Selon une source du secteur pharmaceutique citée sans être nommée, les quantités distribuées aux officines étaient limitées et les stocks se sont vite épuisés dans certains établissements ; cette source appelle à importer des doses supplémentaires. Aucune annonce officielle de doses supplémentaires n'a été trouvée à la date de cet article.",
+      "ar": "في 15 دجنبر 2026، أفاد موقع اليوم 24 بأن مواطنين يشتكون من صعوبة العثور على لقاح الأنفلونزا الموسمية في بعض الصيدليات. وحسب مصدر من القطاع الصيدلي لم يُذكر اسمه، فإن الكميات الموزعة على الصيدليات كانت محدودة ونفد المخزون بسرعة في بعضها؛ ويدعو هذا المصدر إلى استيراد جرعات إضافية. ولم نعثر، إلى تاريخ نشر هذا المقال، على أي إعلان رسمي عن جرعات إضافية."
+    },
+    {
+      "t": "h2",
+      "fr": "Les chiffres annoncés pour la saison",
+      "ar": "الأرقام المعلنة للموسم"
+    },
+    {
+      "t": "p",
+      "fr": "D'après les informations communiquées par Sanofi au Matin le 3 novembre 2026 :",
+      "ar": "حسب المعلومات التي قدمتها سانوفي لجريدة Le Matin في 3 نونبر 2026:"
+    },
+    {
+      "t": "ul",
+      "items": [
+        {
+          "fr": "<strong>180 000 doses</strong> prévues pour la saison 2026-2027 : 120 000 pour le marché privé, 60 000 pour le marché public ;",
+          "ar": "<strong>180 ألف جرعة</strong> مبرمجة لموسم 2026-2027: 120 ألفا للسوق الخاص و60 ألفا للسوق العمومي؛"
+        },
+        {
+          "fr": "une mise à disposition en pharmacie durant la <strong>première quinzaine de novembre</strong> ;",
+          "ar": "توفير اللقاح في الصيدليات خلال <strong>النصف الأول من نونبر</strong>؛"
+        },
+        {
+          "fr": "un prix public de vente de <strong>68 DH</strong> ;",
+          "ar": "ثمن البيع للعموم <strong>68 درهما</strong>؛"
+        },
+        {
+          "fr": "une formule <strong>trivalente</strong> (deux souches A, H1N1 et H3N2, et une souche B Victoria), conforme aux recommandations de l'OMS pour l'hémisphère Nord.",
+          "ar": "تركيبة <strong>ثلاثية التكافؤ</strong> (سلالتان من النوع A، هما H1N1 وH3N2، وسلالة B فيكتوريا)، مطابقة لتوصيات منظمة الصحة العالمية للنصف الشمالي من الكرة الأرضية."
+        }
+      ]
+    },
+    {
+      "t": "p",
+      "fr": "Alyaoum24 précise que ces 180 000 doses correspondent aux quantités programmées pour l'ensemble de la saison, et non aux stocks disponibles à un instant donné. Autrement dit, une officine peut être en rupture alors que d'autres livraisons restent prévues : mieux vaut interroger votre grossiste que promettre une date au patient.",
+      "ar": "ويوضح اليوم 24 أن هذه الجرعات الـ180 ألفا تمثل الكميات المبرمجة للموسم بأكمله، وليس المخزون المتوفر في لحظة معينة. بعبارة أخرى، قد تنفد الجرعات في صيدلية بينما لا تزال شحنات أخرى مبرمجة: من الأفضل سؤال الموزع بدل وعد المريض بتاريخ محدد."
+    },
+    {
+      "t": "h2",
+      "fr": "Ce que l'AMMPS a demandé à la filière",
+      "ar": "ما طلبته الوكالة من القطاع"
+    },
+    {
+      "t": "p",
+      "fr": "Mi-novembre 2026, selon SantéMag, l'Agence marocaine du médicament et des produits de santé a demandé aux industriels et aux grossistes-répartiteurs d'anticiper les besoins de l'hiver : adapter production, importation et distribution, maintenir les stocks de sécurité et signaler sans délai toute difficulté d'approvisionnement à l'Observatoire du médicament. Voir notre article sur <a href=\"/blog/ruptures-medicaments-hiver-ammps-officine/\">les ruptures de médicaments en hiver</a>.",
+      "ar": "في منتصف نونبر 2026، وحسب موقع SantéMag، طلبت الوكالة المغربية للأدوية والمنتجات الصحية من المصنعين والموزعين بالجملة استباق حاجيات فصل الشتاء: ملاءمة الإنتاج والاستيراد والتوزيع، والحفاظ على مخزون الأمان، والتبليغ دون تأخير عن أي صعوبة في التموين إلى مرصد الأدوية."
+    },
+    {
+      "t": "cta"
+    },
+    {
+      "t": "h2",
+      "fr": "Gérer des doses limitées à l'officine",
+      "ar": "تدبير جرعات محدودة في الصيدلية"
+    },
+    {
+      "t": "ul",
+      "items": [
+        {
+          "fr": "<strong>Tenez une liste d'attente</strong> : nom, téléphone, date de la demande. Quand les doses arrivent, vous rappelez les patients dans l'ordre, au lieu de les laisser chercher ailleurs.",
+          "ar": "<strong>أعدوا لائحة انتظار</strong>: الاسم، الهاتف، تاريخ الطلب. عند وصول الجرعات، تتصلون بالمرضى بالترتيب بدل تركهم يبحثون في مكان آخر."
+        },
+        {
+          "fr": "<strong>Pensez d'abord aux personnes à risque</strong> : l'OMS cite en priorité les femmes enceintes, les enfants de 6 mois à 5 ans, les personnes de plus de 65 ans, les malades chroniques et les professionnels de santé. Signalez-leur l'arrivée des doses en premier.",
+          "ar": "<strong>فكروا أولا في الفئات الهشة</strong>: تذكر منظمة الصحة العالمية في الأولوية النساء الحوامل، والأطفال من 6 أشهر إلى 5 سنوات، ومن تجاوزوا 65 سنة، والمصابين بأمراض مزمنة، ومهنيي الصحة. أخبروهم أولا بوصول الجرعات."
+        },
+        {
+          "fr": "<strong>Notez chaque commande non servie</strong> : date, quantité demandée, quantité reçue. Ces faits datés sont utiles si votre syndicat ou l'AMMPS recense les difficultés.",
+          "ar": "<strong>سجلوا كل طلبية لم تُلبَّ</strong>: التاريخ، الكمية المطلوبة، الكمية المستلمة. هذه الوقائع المؤرخة مفيدة إذا قامت نقابتكم أو الوكالة بإحصاء الصعوبات."
+        },
+        {
+          "fr": "<strong>Respectez la conservation</strong> indiquée sur la boîte (au réfrigérateur, sans congeler) dès la réception, et vérifiez la date de péremption des doses reçues.",
+          "ar": "<strong>احترموا شروط الحفظ</strong> المبينة على العلبة (في الثلاجة، دون تجميد) منذ الاستلام، وتحققوا من تاريخ صلاحية الجرعات المستلمة."
+        },
+        {
+          "fr": "<strong>Soyez clair sur les délais</strong> : selon Le Matin, la protection est optimale environ deux semaines après l'injection. Ne promettez pas de date de livraison que vous n'avez pas.",
+          "ar": "<strong>كونوا واضحين بشأن الآجال</strong>: حسب Le Matin، تكون الحماية في أفضل مستوياتها بعد أسبوعين تقريبا من الحقن. لا تعدوا بتاريخ تسليم لا تتوفرون عليه."
+        }
+      ]
+    },
+    {
+      "t": "h2",
+      "fr": "Au comptoir, en attendant le vaccin",
+      "ar": "عند الشباك، في انتظار اللقاح"
+    },
+    {
+      "t": "p",
+      "fr": "Le vaccin n'est pas le seul levier. L'OMS rappelle les gestes simples : rester chez soi quand on se sent malade, se laver les mains régulièrement, se couvrir la bouche et le nez en toussant ou en éternuant. Pour un patient fragile (grossesse, maladie chronique, grand âge, nourrisson) qui présente des signes de grippe, orientez-le vers un médecin sans attendre.",
+      "ar": "اللقاح ليس الوسيلة الوحيدة. تذكر منظمة الصحة العالمية بالإجراءات البسيطة: البقاء في المنزل عند المرض، وغسل اليدين، وتغطية الفم والأنف عند السعال. وبالنسبة للمريض الهش (الحمل، مرض مزمن، سن متقدمة، رضيع) الذي تظهر عليه أعراض الأنفلونزا، وجهوه إلى الطبيب دون تأخير."
+    },
+    {
+      "t": "h2",
+      "fr": "Avec ZILI Pharma",
+      "ar": "مع ZILI Pharma"
+    },
+    {
+      "t": "p",
+      "fr": "Les rappels patients permettent de prévenir les personnes en liste d'attente dès que les doses sont là. La réception par scan et les commandes suggérées gardent la trace de ce qui a été commandé et réellement livré, utile pour documenter une rupture. Le suivi du stock et des lots, avec les alertes de péremption, montre les doses disponibles et leurs dates, et le tableau de bord donne une vue d'ensemble des ventes de la saison. Voir aussi notre article <a href=\"/blog/saison-grippe-2026-2027-officine/\">préparer son officine pour la grippe</a>.",
+      "ar": "تتيح تذكيرات المرضى إخبار الأشخاص المسجلين في لائحة الانتظار بمجرد وصول الجرعات. ويحتفظ الاستلام بالمسح الضوئي والطلبيات المقترحة بأثر ما تم طلبه وما تم تسليمه فعلا، وهو مفيد لتوثيق الانقطاع. ويُظهر تتبع المخزون والحصص، مع تنبيهات انتهاء الصلاحية، الجرعات المتوفرة وتواريخها، وتقدم لوحة القيادة نظرة شاملة على مبيعات الموسم."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Vaccin contre la grippe saisonnière : des difficultés d'approvisionnement dans les pharmacies marocaines",
+      "media": "Alyaoum24 Français",
+      "date": "2026-12-15",
+      "url": "https://fr.alyaoum24.com/accueil/68172.html"
+    },
+    {
+      "titre": "Grippe saisonnière : 180.000 doses dès la première quinzaine de novembre et une formule actualisée",
+      "media": "Le Matin",
+      "date": "2026-11-03",
+      "url": "https://lematin.ma/societe/grippe-saisonniere-vaccin-a-68-dh-en-pharmacie-des-novembre-au-maroc/373848"
+    },
+    {
+      "titre": "Médicaments : l'AMMPS appelle à anticiper les risques de rupture durant l'hiver 2026-2027",
+      "media": "SantéMag",
+      "date": "2026-11-13",
+      "url": "https://santemag.ma/medicaments-lammps-appelle-a-anticiper-les-risques-de-rupture-durant-lhiver-2026-2027/"
+    },
+    {
+      "titre": "Grippe saisonnière : principaux repères",
+      "media": "Organisation mondiale de la santé",
+      "date": "2025-02-28",
+      "url": "https://www.who.int/fr/news-room/fact-sheets/detail/influenza-(seasonal)"
+    }
+  ],
+  "liens": [
+    [
+      "/blog/saison-grippe-2026-2027-officine/",
+      "Grippe saisonnière 2026-2027 : préparer son officine"
+    ],
+    [
+      "/guides/eviter-ruptures-stock-pharmacie/",
+      "Ruptures de stock en officine : comment les éviter"
+    ]
+  ],
+  "rang": 0
+}
