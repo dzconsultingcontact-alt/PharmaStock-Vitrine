@@ -19,9 +19,9 @@ LIENS = [
     ('reseau', '/#reseau', 'Réseau', 'الشبكة', 'psn-o3'),
     ('offres', '/offres.html', 'Offres', 'العروض', ''),
     ('fournisseurs', '/fournisseurs/', 'Fournisseurs', 'الموردون', ''),
-    ('cliniques', '/cliniques/', 'Cliniques', 'المصحات', ''),
     ('garde', '/pharmacie-de-garde/', 'Pharmacies de garde', 'صيدليات الحراسة', ''),
     ('blog', '/blog/', 'Actualités', 'المستجدات', 'psn-o2'),
+    ('medical', 'https://zilimedical.com/', 'Cabinet médical', 'عيادة طبية', 'psn-med'),
 ]
 MOBILE = [
     ('fonctionnalites', '/fonctionnalites.html', 'Fonctionnalités', 'الوظائف'),
@@ -30,7 +30,7 @@ MOBILE = [
     ('pionnieres', '/#pionnieres', 'Offre 30 premières pharmacies', 'عرض أول 30 صيدلية'),
     ('offres', '/offres.html', 'Offres', 'العروض'),
     ('fournisseurs', '/fournisseurs/', 'Espace fournisseurs', 'فضاء الموردين'),
-    ('cliniques', '/cliniques/', 'Cliniques et centres médicaux', 'المصحات والمراكز الطبية'),
+    ('medical', 'https://zilimedical.com/', 'Cabinet médical, clinique', 'عيادة أو مصحة'),
     ('garde', '/pharmacie-de-garde/', 'Pharmacies de garde', 'صيدليات الحراسة'),
     ('guides', '/guides/', 'Guides', 'الأدلة'),
     ('blog', '/blog/', 'Actualités', 'المستجدات'),
@@ -48,7 +48,7 @@ SCRIPT = ("<script>function psMenu(f){var m=document.getElementById('mobileMenu'
 def page_courante(chemin):
     """Clé du lien à mettre en évidence pour cette page."""
     c = chemin.replace(os.sep, '/')
-    for prefixe, cle in (('fonctionnalites.html', 'fonctionnalites'), ('offres.html', 'offres'), ('fournisseurs/', 'fournisseurs'), ('cliniques/', 'cliniques'),
+    for prefixe, cle in (('fonctionnalites.html', 'fonctionnalites'), ('offres.html', 'offres'), ('fournisseurs/', 'fournisseurs'),
                          ('pharmacie-de-garde/', 'garde'), ('blog/', 'blog'), ('guides/', 'guides'), ('contact.html', 'contact'), ('qui-sommes-nous.html', 'apropos')):
         if c.startswith(prefixe):
             return cle
