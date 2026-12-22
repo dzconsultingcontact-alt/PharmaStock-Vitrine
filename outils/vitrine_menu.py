@@ -10,7 +10,7 @@ Usage : python3 outils/vitrine_menu.py . (à la racine du site)
 import glob, os, re, sys
 
 RACINE = sys.argv[1]
-VERSION = '16'  # ?v= des fichiers communs (ps-site.css, ps-site.js) : à augmenter à chaque changement de l'un des deux, jamais un numéro déjà servi
+VERSION = '19'  # ?v= des fichiers communs (ps-site.css, ps-site.js) : à augmenter à chaque changement de l'un des deux, jamais un numéro déjà servi
 
 # (clé, adresse, libellé, arabe, classe qui retire le lien quand la place manque)
 LIENS = [
@@ -19,6 +19,7 @@ LIENS = [
     ('reseau', '/#reseau', 'Réseau', 'الشبكة', 'psn-o3'),
     ('offres', '/offres.html', 'Offres', 'العروض', ''),
     ('fournisseurs', '/fournisseurs/', 'Fournisseurs', 'الموردون', ''),
+    ('cliniques', '/cliniques/', 'Cliniques', 'المصحات', ''),
     ('garde', '/pharmacie-de-garde/', 'Pharmacies de garde', 'صيدليات الحراسة', ''),
     ('blog', '/blog/', 'Actualités', 'المستجدات', 'psn-o2'),
 ]
@@ -29,6 +30,7 @@ MOBILE = [
     ('pionnieres', '/#pionnieres', 'Offre 30 premières pharmacies', 'عرض أول 30 صيدلية'),
     ('offres', '/offres.html', 'Offres', 'العروض'),
     ('fournisseurs', '/fournisseurs/', 'Espace fournisseurs', 'فضاء الموردين'),
+    ('cliniques', '/cliniques/', 'Cliniques et centres médicaux', 'المصحات والمراكز الطبية'),
     ('garde', '/pharmacie-de-garde/', 'Pharmacies de garde', 'صيدليات الحراسة'),
     ('guides', '/guides/', 'Guides', 'الأدلة'),
     ('blog', '/blog/', 'Actualités', 'المستجدات'),
@@ -46,7 +48,7 @@ SCRIPT = ("<script>function psMenu(f){var m=document.getElementById('mobileMenu'
 def page_courante(chemin):
     """Clé du lien à mettre en évidence pour cette page."""
     c = chemin.replace(os.sep, '/')
-    for prefixe, cle in (('fonctionnalites.html', 'fonctionnalites'), ('offres.html', 'offres'), ('fournisseurs/', 'fournisseurs'),
+    for prefixe, cle in (('fonctionnalites.html', 'fonctionnalites'), ('offres.html', 'offres'), ('fournisseurs/', 'fournisseurs'), ('cliniques/', 'cliniques'),
                          ('pharmacie-de-garde/', 'garde'), ('blog/', 'blog'), ('guides/', 'guides'), ('contact.html', 'contact'), ('qui-sommes-nous.html', 'apropos')):
         if c.startswith(prefixe):
             return cle

@@ -114,9 +114,9 @@ html[dir=rtl] a[href^="tel:"],html[dir=rtl] .ps-ltr{direction:ltr;unicode-bidi:e
 .psn-hb.active span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 /* le menu se resserre avant de passer au bouton : les liens les moins utiles s'effacent d'abord */
 @media (max-width:1470px){.psn-in{gap:24px;padding:16px 24px}.psn-links{gap:20px}.psn-logo span{font-size:25px}.psn-actions{gap:14px}.psn .psn-actions .ps-lang{margin-inline-end:0}}
-@media (max-width:1355px){.psn-o1{display:none!important}}
-@media (max-width:1245px){.psn-o2{display:none!important}}
-@media (max-width:1185px){.psn-o3{display:none!important}}
+@media (max-width:1470px){.psn-o1{display:none!important}}
+@media (max-width:1355px){.psn-o2{display:none!important}}
+@media (max-width:1270px){.psn-o3{display:none!important}}
 @media (max-width:1115px){.psn-in{gap:18px}.psn-links{gap:16px}.psn-links a,.psn-login,.psn-cta{font-size:14.5px}.psn-cta{padding:10px 16px}}
 @media (max-width:1060px){.psn-links{display:none}.psn-hb{display:flex}.psn-in{justify-content:space-between}}
 @media (max-width:640px){.psn-in{padding:10px 16px;gap:12px;min-height:64px}.psn-cta{min-height:0}.psn-actions{display:none}.psn-logo span{font-size:24px}}
