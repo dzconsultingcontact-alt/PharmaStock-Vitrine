@@ -10,7 +10,7 @@ Usage : python3 outils/vitrine_menu.py . (à la racine du site)
 import glob, os, re, sys
 
 RACINE = sys.argv[1]
-VERSION = '16'  # ?v= des fichiers communs (ps-site.css, ps-site.js) : à augmenter à chaque changement de l'un des deux, jamais un numéro déjà servi
+VERSION = '19'  # ?v= des fichiers communs (ps-site.css, ps-site.js) : à augmenter à chaque changement de l'un des deux, jamais un numéro déjà servi
 
 # (clé, adresse, libellé, arabe, classe qui retire le lien quand la place manque)
 LIENS = [
@@ -21,6 +21,7 @@ LIENS = [
     ('fournisseurs', '/fournisseurs/', 'Fournisseurs', 'الموردون', ''),
     ('garde', '/pharmacie-de-garde/', 'Pharmacies de garde', 'صيدليات الحراسة', ''),
     ('blog', '/blog/', 'Actualités', 'المستجدات', 'psn-o2'),
+    ('medical', 'https://zilimedical.com/', 'Cabinet médical', 'عيادة طبية', 'psn-med'),
 ]
 MOBILE = [
     ('fonctionnalites', '/fonctionnalites.html', 'Fonctionnalités', 'الوظائف'),
@@ -29,6 +30,7 @@ MOBILE = [
     ('pionnieres', '/#pionnieres', 'Offre 30 premières pharmacies', 'عرض أول 30 صيدلية'),
     ('offres', '/offres.html', 'Offres', 'العروض'),
     ('fournisseurs', '/fournisseurs/', 'Espace fournisseurs', 'فضاء الموردين'),
+    ('medical', 'https://zilimedical.com/', 'Cabinet médical, clinique', 'عيادة أو مصحة'),
     ('garde', '/pharmacie-de-garde/', 'Pharmacies de garde', 'صيدليات الحراسة'),
     ('guides', '/guides/', 'Guides', 'الأدلة'),
     ('blog', '/blog/', 'Actualités', 'المستجدات'),

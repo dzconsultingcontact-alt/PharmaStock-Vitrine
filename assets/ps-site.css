@@ -112,13 +112,17 @@ html[dir=rtl] a[href^="tel:"],html[dir=rtl] .ps-ltr{direction:ltr;unicode-bidi:e
 .psn-hb.active span:nth-child(1){transform:translateY(7px) rotate(45deg)}
 .psn-hb.active span:nth-child(2){opacity:0}
 .psn-hb.active span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+/* bouton vers ZILI Medical */
+.psn-links a.psn-med{border:1.5px solid #2443B0;border-radius:10px;padding:7px 13px;color:#2443B0;font-weight:700}
+.psn-links a.psn-med:hover{background:#2443B0;color:#fff}
+.psn-links a.psn-med::after{display:none}
 /* le menu se resserre avant de passer au bouton : les liens les moins utiles s'effacent d'abord */
 @media (max-width:1470px){.psn-in{gap:24px;padding:16px 24px}.psn-links{gap:20px}.psn-logo span{font-size:25px}.psn-actions{gap:14px}.psn .psn-actions .ps-lang{margin-inline-end:0}}
-@media (max-width:1355px){.psn-o1{display:none!important}}
-@media (max-width:1245px){.psn-o2{display:none!important}}
-@media (max-width:1185px){.psn-o3{display:none!important}}
-@media (max-width:1115px){.psn-in{gap:18px}.psn-links{gap:16px}.psn-links a,.psn-login,.psn-cta{font-size:14.5px}.psn-cta{padding:10px 16px}}
-@media (max-width:1060px){.psn-links{display:none}.psn-hb{display:flex}.psn-in{justify-content:space-between}}
+.psn-o1{display:none!important}
+@media (max-width:1355px){.psn-o2{display:none!important}}
+@media (max-width:1270px){.psn-o3{display:none!important}}
+@media (max-width:1200px){.psn-in{gap:18px}.psn-links{gap:16px}.psn-links a,.psn-login,.psn-cta{font-size:14.5px}.psn-cta{padding:10px 16px}}
+@media (max-width:1150px){.psn-links{display:none}.psn-hb{display:flex}.psn-in{justify-content:space-between}}
 @media (max-width:640px){.psn-in{padding:10px 16px;gap:12px;min-height:64px}.psn-cta{min-height:0}.psn-actions{display:none}.psn-logo span{font-size:24px}}
 /* menu du téléphone */
 .psn-mm,.psn-mm *{box-sizing:border-box}
@@ -134,7 +138,7 @@ html[dir=rtl] a[href^="tel:"],html[dir=rtl] .ps-ltr{direction:ltr;unicode-bidi:e
 .psn-mm-cta1{background:#0E6B6A;color:#fff;border:0}
 .psn-mm-cta2{border:1.5px solid #E1E7E4;color:#0B1B2B;background:#fff}
 .psn-mm .psn-mm-ctas .ps-lang{border:1.5px solid #E1E7E4!important;border-radius:14px!important;color:#0B1B2B!important;background:#fff!important;font-family:'Cairo','Inter',sans-serif;font-weight:800!important;font-size:16px;cursor:pointer}
-@media (min-width:1061px){.psn-mm{display:none!important}}
+@media (min-width:1151px){.psn-mm{display:none!important}}
 [dir=rtl] .psn,[dir=rtl] .psn-mm{font-family:'Cairo','Inter',system-ui,sans-serif}
 [dir=rtl] .psn-mm-item a::after{content:"‹"}
 /* bandeau défilant : mêmes mesures que celui de la page d'accueil */
