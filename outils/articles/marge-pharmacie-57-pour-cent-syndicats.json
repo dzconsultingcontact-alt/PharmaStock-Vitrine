@@ -1,0 +1,162 @@
+{
+  "slug": "marge-pharmacie-57-pour-cent-syndicats",
+  "date": "2026-12-28",
+  "categorie": "Réglementation",
+  "categorie_ar": "التنظيم",
+  "titre": "Marge des pharmacies au Maroc : les syndicats contestent les 57\u00a0%",
+  "titre_ar": "هامش ربح الصيدليات بالمغرب: النقابات تطعن في نسبة 57 في المائة",
+  "description": "Marge pharmacie au Maroc : la FNSPM et l'UNPM contestent le chiffre de 57 %. Barème réglementaire, marge brute et nette, et comment calculer la vôtre.",
+  "description_ar": "هامش ربح الصيدلية بالمغرب: الجامعة الوطنية والاتحاد الوطني يطعنان في رقم 57%. السلم التنظيمي، الهامش الخام والصافي، وكيف تحسبون هامشكم.",
+  "chapo": "Le 21 décembre 2026, deux organisations de pharmaciens d'officine, la FNSPM et l'UNPM, ont publié des communiqués pour contester les taux de marge attribués aux officines dans le débat public. Ce que dit le barème, ce que demandent les syndicats, et pourquoi chaque officine a intérêt à connaître sa propre marge.",
+  "chapo_ar": "في 21 دجنبر 2026، نشرت منظمتان لصيادلة الصيدليات، الجامعة الوطنية لنقابات صيادلة المغرب والاتحاد الوطني لصيادلة المغرب، بلاغين يطعنان في نسب الهامش المنسوبة إلى الصيدليات في النقاش العمومي. ما يقوله السلم، وما تطالب به النقابات، ولماذا من مصلحة كل صيدلية أن تعرف هامشها الحقيقي.",
+  "mots_cles": "marge pharmacie maroc, marge pharmacien 57%, rentabilité officine maroc, prix médicaments tranches T1 T2 T3 T4, FNSPM communiqué, UNPM marge, marge brute marge nette pharmacie",
+  "blocs": [
+    {
+      "t": "p",
+      "fr": "Dans le débat sur le coût du médicament et la réforme du système de santé, un chiffre revient souvent : les pharmacies toucheraient une marge de 57 %. Les syndicats de pharmaciens d'officine répondent que ce chiffre est mal compris et qu'il confond marge brute et bénéfice.",
+      "ar": "في النقاش حول كلفة الدواء وإصلاح المنظومة الصحية، يتكرر رقم بعينه: الصيدليات تحصل على هامش ربح قدره 57%. وترد نقابات صيادلة الصيدليات بأن هذا الرقم يُفهم بشكل خاطئ وأنه يخلط بين الهامش الخام والربح."
+    },
+    {
+      "t": "h2",
+      "fr": "Deux communiqués le 21 décembre",
+      "ar": "بلاغان في 21 دجنبر"
+    },
+    {
+      "t": "p",
+      "fr": "Selon Le Desk, la Fédération nationale des syndicats des pharmaciens du Maroc (FNSPM) a rendu public le 21 décembre 2026 un communiqué sur la place du médicament dans la réforme du système de santé. Elle y conteste le chiffre de 57 % de marge, qu'elle dit « régulièrement avancé dans le débat public par certains acteurs et lobbies ». Le même jour, d'après TelQuel, l'Union nationale des pharmaciens du Maroc (UNPM), présidée par Hicham Fassih, a jugé faux les taux de marge attribués aux officines et dénoncé une confusion entre marge brute et bénéfice net.",
+      "ar": "حسب موقع Le Desk، نشرت الجامعة الوطنية لنقابات صيادلة المغرب في 21 دجنبر 2026 بلاغا حول مكانة الدواء في إصلاح المنظومة الصحية، تطعن فيه في رقم 57%، الذي تقول إنه « يُطرح بانتظام في النقاش العمومي من طرف بعض الفاعلين واللوبيات ». وفي اليوم نفسه، حسب TelQuel، اعتبر الاتحاد الوطني لصيادلة المغرب، الذي يرأسه هشام فصيح، أن نسب الهامش المنسوبة إلى الصيدليات خاطئة، منتقدا الخلط بين الهامش الخام والربح الصافي."
+    },
+    {
+      "t": "h2",
+      "fr": "Ce que dit vraiment le barème",
+      "ar": "ما يقوله السلم فعلا"
+    },
+    {
+      "t": "p",
+      "fr": "Le Desk rappelle que le taux de 57 % existe bien dans la réglementation (décret du 18 décembre 2013), mais qu'il se calcule sur le prix fabricant hors taxes, et non sur le prix de vente au public. D'après le barème détaillé par Le Desk :",
+      "ar": "يذكّر Le Desk بأن نسبة 57% موجودة فعلا في التنظيم (مرسوم 18 دجنبر 2013)، لكنها تُحتسب على ثمن المصنع دون احتساب الرسوم، وليس على ثمن البيع للعموم. وحسب السلم الذي فصّله Le Desk:"
+    },
+    {
+      "t": "ul",
+      "items": [
+        {
+          "fr": "jusqu'à 166 DH de prix fabricant hors taxes : <strong>57 %</strong>, soit près de <strong>34 % du prix public</strong> ;",
+          "ar": "إلى غاية 166 درهما من ثمن المصنع دون رسوم: <strong>57%</strong>، أي ما يقارب <strong>34% من ثمن البيع للعموم</strong>؛"
+        },
+        {
+          "fr": "de 166 à 588 DH : <strong>47 %</strong>, soit près de <strong>30 % du prix public</strong> ;",
+          "ar": "من 166 إلى 588 درهما: <strong>47%</strong>، أي ما يقارب <strong>30% من ثمن البيع للعموم</strong>؛"
+        },
+        {
+          "fr": "au-delà : un <strong>forfait de 300 DH</strong> par boîte, puis de <strong>400 DH</strong> quand le prix fabricant dépasse 1 766 DH.",
+          "ar": "ما فوق ذلك: <strong>مبلغ جزافي قدره 300 درهم</strong> للعلبة، ثم <strong>400 درهم</strong> عندما يتجاوز ثمن المصنع 1766 درهما."
+        }
+      ]
+    },
+    {
+      "t": "p",
+      "fr": "Autrement dit, sur les médicaments les plus chers, la marge de l'officine devient fixe et pèse de moins en moins dans le prix : Le Desk cite l'exemple d'un médicament à 20 000 DH, sur lequel le forfait de 400 DH représente 2 %. Toujours selon Le Desk, la FNSPM estime la marge nette d'une officine, une fois payés loyers, salaires, impôts et charges, « généralement entre 8 et 10 % ».",
+      "ar": "بعبارة أخرى، في الأدوية الأغلى ثمنا يصبح هامش الصيدلية ثابتا ويقل وزنه في الثمن: يذكر Le Desk مثال دواء بـ20 ألف درهم، يمثل فيه المبلغ الجزافي البالغ 400 درهم نسبة 2%. ودائما حسب Le Desk، تقدّر الجامعة الوطنية الهامش الصافي للصيدلية، بعد أداء الكراء والأجور والضرائب والتكاليف، « عموما بين 8 و10% »."
+    },
+    {
+      "t": "cta"
+    },
+    {
+      "t": "h2",
+      "fr": "Ce que demandent les syndicats",
+      "ar": "ما تطالب به النقابات"
+    },
+    {
+      "t": "p",
+      "fr": "Les deux organisations font le lien avec les médicaments des tranches de prix les plus élevées (T3 et T4), qui pèseraient selon elles près de 40 % des dépenses de médicaments des organismes de couverture. Ce chiffre vient des communiqués : Le Desk note que le rapport de la Cour des comptes ne le détaille pas. Parmi les demandes rapportées :",
+      "ar": "تربط المنظمتان ذلك بأدوية الشطرين الأعلى ثمنا (T3 وT4)، التي تمثل حسبهما ما يقارب 40% من نفقات الأدوية لدى هيئات التغطية. هذا الرقم مصدره البلاغان: ويشير Le Desk إلى أن تقرير المجلس الأعلى للحسابات لا يفصّله. ومن بين المطالب المنقولة:"
+    },
+    {
+      "t": "ul",
+      "items": [
+        {
+          "fr": "la publication par les organismes de l'AMO de statistiques détaillées et ventilées par tranche de prix (FNSPM, UNPM) ;",
+          "ar": "نشر هيئات التأمين الإجباري عن المرض لإحصائيات مفصلة وموزعة حسب أشطر الأثمان (الجامعة الوطنية والاتحاد الوطني)؛"
+        },
+        {
+          "fr": "des enquêtes sur la dispensation des médicaments coûteux et plus de transparence sur les remises des laboratoires (FNSPM) ;",
+          "ar": "فتح تحقيقات حول صرف الأدوية المكلفة ومزيد من الشفافية بخصوص تخفيضات المختبرات (الجامعة الوطنية)؛"
+        },
+        {
+          "fr": "une étude économique indépendante sur la situation financière des officines et une répartition équitable des médicaments, notamment les plus chers (UNPM).",
+          "ar": "دراسة اقتصادية مستقلة حول الوضعية المالية للصيدليات وتوزيع عادل للأدوية، خاصة الأغلى ثمنا (الاتحاد الوطني)."
+        }
+      ]
+    },
+    {
+      "t": "h2",
+      "fr": "Connaître sa propre marge : la bonne méthode",
+      "ar": "معرفة هامشكم الخاص: الطريقة الصحيحة"
+    },
+    {
+      "t": "p",
+      "fr": "Quelle que soit l'issue du débat, ce sont vos chiffres qui comptent face à un banquier, un associé ou lors d'une discussion avec un grossiste. Quelques repères simples :",
+      "ar": "مهما كانت نتيجة النقاش، فإن أرقامكم أنتم هي التي تهم أمام البنك أو الشريك أو خلال التفاوض مع الموزع. بعض المعالم البسيطة:"
+    },
+    {
+      "t": "ul",
+      "items": [
+        {
+          "fr": "<strong>Marge brute</strong> = chiffre d'affaires hors taxes moins le coût d'achat des produits vendus. Exprimez-la en pourcentage du chiffre d'affaires, pas du prix d'achat, pour comparer ce qui est comparable ;",
+          "ar": "<strong>الهامش الخام</strong> = رقم المعاملات دون رسوم ناقص كلفة شراء المنتجات المبيعة. عبّروا عنه كنسبة من رقم المعاملات وليس من ثمن الشراء، لمقارنة ما هو قابل للمقارنة؛"
+        },
+        {
+          "fr": "<strong>Marge nette</strong> = marge brute moins loyer, salaires, cotisations, énergie, logiciel, frais bancaires et impôts ;",
+          "ar": "<strong>الهامش الصافي</strong> = الهامش الخام ناقص الكراء والأجور والاشتراكات والطاقة والبرنامج المعلوماتي والمصاريف البنكية والضرائب؛"
+        },
+        {
+          "fr": "<strong>Le mix des ventes</strong> compte : un mois avec beaucoup de produits chers au forfait augmente le chiffre d'affaires mais fait baisser le taux de marge ;",
+          "ar": "<strong>تركيبة المبيعات</strong> مهمة: شهر بكثير من المنتجات الغالية ذات المبلغ الجزافي يرفع رقم المعاملات لكنه يخفض نسبة الهامش؛"
+        },
+        {
+          "fr": "<strong>Les pertes</strong> réduisent la marge réelle : produits périmés, casse, écarts d'inventaire et crédits clients non recouvrés ;",
+          "ar": "<strong>الخسائر</strong> تقلص الهامش الحقيقي: المنتجات منتهية الصلاحية، والكسر، وفوارق الجرد، وديون الزبناء غير المستخلصة؛"
+        },
+        {
+          "fr": "<strong>Le stock immobilisé</strong> a un coût : un stock trop lourd en produits chers mobilise de la trésorerie sans améliorer la marge.",
+          "ar": "<strong>المخزون المجمّد</strong> له كلفة: مخزون مثقل بالمنتجات الغالية يجمّد السيولة دون أن يحسّن الهامش."
+        }
+      ]
+    },
+    {
+      "t": "h2",
+      "fr": "Avec ZILI Pharma",
+      "ar": "مع ZILI Pharma"
+    },
+    {
+      "t": "p",
+      "fr": "Le tableau de bord affiche le chiffre d'affaires du jour, et le bilan du mois donne la marge et le résultat estimés. Le suivi du stock et des lots et l'alerte sur les péremptions limitent les pertes, l'inventaire tournant réduit les écarts, et les commandes suggérées évitent de surstocker les produits chers. Le suivi du crédit client montre ce qui reste à encaisser.",
+      "ar": "تعرض لوحة القيادة رقم معاملات اليوم، ويقدم ملخص الشهر الهامش والنتيجة التقديريين. ويحدّ تتبع المخزون والحصص والتنبيه إلى انتهاء الصلاحية من الخسائر، ويقلّص الجرد الدوري الفوارق، وتجنّب الطلبيات المقترحة تكديس المنتجات الغالية. ويُظهر تتبع ديون الزبناء ما تبقى للتحصيل."
+    }
+  ],
+  "sources": [
+    {
+      "titre": "Les pharmaciens réclament une enquête sur la distribution des médicaments les plus chers",
+      "media": "Le Desk",
+      "date": "2026-12-21",
+      "url": "https://ledesk.ma/2026/12/21/les-pharmaciens-reclament-une-enquete-sur-la-distribution-des-medicaments-les-plus-chers/"
+    },
+    {
+      "titre": "Pharmacies : l'UNPM refuse le rôle de bouc émissaire",
+      "media": "TelQuel",
+      "date": "2026-12-22",
+      "url": "https://telquel.ma/2026/12/22/pharmacies-lunpm-refuse-le-role-de-bouc-emissaire_2024071"
+    }
+  ],
+  "liens": [
+    [
+      "/blog/marge-rentabilite-pharmacie-maroc/",
+      "Marge et rentabilité d'une pharmacie au Maroc : les notions à maîtriser"
+    ],
+    [
+      "/blog/tableau-de-bord-pharmacien-indicateurs/",
+      "Tableau de bord du pharmacien : les 8 indicateurs à suivre"
+    ]
+  ],
+  "rang": 0
+}
