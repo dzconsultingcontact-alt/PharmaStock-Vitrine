@@ -65,6 +65,8 @@
     var sel = el('select', { 'aria-label': T.ville });
     VILLES.forEach(function (v) { var o = el('option', { value: v[0] }, v[1]); if (v[0] === ville) o.selected = true; sel.appendChild(o); });
     barre.appendChild(sel);
+    // Toutes les villes couvertes par le serveur (plus de 80) ; la liste VILLES ci-dessus sert de secours
+    try { var nomsConnus = {}; VILLES.forEach(function (v) { nomsConnus[v[0]] = v[1]; }); fetch(API + '/villes').then(function (r) { return r.ok ? r.json() : null; }).then(function (l) { if (!l || !l.length) return; var actuelle = sel.value; sel.innerHTML = ''; l.forEach(function (v) { var o = el('option', { value: v.slug }, nomsConnus[v.slug] || v.nom); if (v.slug === actuelle) o.selected = true; sel.appendChild(o); }); }).catch(function () {}); } catch (e) {}
     var boutons = {};
     [['maintenant', T.maintenant], ['NUIT', T.nuit], ['24H', T.h24], ['tous', T.toutes]].forEach(function (f) {
       var b = el('button', { type: 'button' }, f[1]); b.onclick = function () { filtre = f[0]; limite = 9; majBoutons(); rendre(); };
